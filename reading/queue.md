@@ -1,7 +1,7 @@
 # 待读队列 · 2026-12-07
 
-> 本次抓取：共 0 条新内容
-> 手机级（≥7.0）：137 条 · 电脑级（≥5.0）：221 条
+> 本次抓取：共 77 条新内容
+> 手机级（≥7.0）：146 条 · 电脑级（≥5.0）：236 条
 
 挑一条，读两小时。手机端只推第一条。
 
@@ -9,1233 +9,1314 @@
 
 ## 🔥 值得花时间（7.0+）
 
-### 1. `8.27` DexNDF: Object-Aware Geometric Dexterous Hand Priors
+### 1. `8.50` LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
 
-- 控制 · arxiv_ro · 3.2 天前
+- 感知 · arxiv_ro · 2.5 天前
+- [arXiv](https://arxiv.org/abs/2612.07734) · [PDF](https://arxiv.org/pdf/2612.07734v1)
+- Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant …
+- 命中关键词：vla, manipulation, policy
+
+- [ ] 已读
+
+### 2. `8.39` Compositional Embodied World Models via Implicit Coupling
+
+- 通用 · arxiv_ro · 2.7 天前
+- [arXiv](https://arxiv.org/abs/2612.07233) · [PDF](https://arxiv.org/pdf/2612.07233v1)
+- This paper proposes a compositional world modeling approach via differentiable implicit coupling. The proposed method consists of three parts: two world models trained independently, a six-dimensional spatial wrench interface designed, and a gradient-recomputa…
+- 命中关键词：embodied, world model, mujoco
+
+- [ ] 已读
+
+### 3. `8.34` EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model
+
+- 感知 · arxiv_ro · 2.9 天前
+- [arXiv](https://arxiv.org/abs/2612.07016) · [PDF](https://arxiv.org/pdf/2612.07016v1)
+- Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence. Elevators, which robots must share with people to serve multi-floor buildings, pose this requ…
+- 命中关键词：embodied, world model, policy
+
+- [ ] 已读
+
+### 4. `8.27` DexNDF: Object-Aware Geometric Dexterous Hand Priors
+
+- 控制 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06306) · [PDF](https://arxiv.org/pdf/2612.06306v1)
 - Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a produ…
 - 命中关键词：manipulation, dexterous, imitation, grasp
 
 - [ ] 已读
 
-### 2. `8.27` Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+### 5. `8.27` Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
 
-- 控制 · arxiv_ro · 3.2 天前
+- 控制 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06199) · [PDF](https://arxiv.org/pdf/2612.06199v1)
 - Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradie…
 - 命中关键词：dexterous, world model, policy
 
 - [ ] 已读
 
-### 3. `8.27` DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks
+### 6. `8.27` DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks
 
-- 控制 · arxiv_ro · 3.3 天前
+- 控制 · arxiv_ro · 3.5 天前
 - [arXiv](https://arxiv.org/abs/2612.06043) · [PDF](https://arxiv.org/pdf/2612.06043v1)
 - We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video. Existing approaches either learn adaptation mechanisms whose generalization rema…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 4. `8.27` Next-WAM: Any-to-any World Action Model for Robotic Manipulation
+### 7. `8.27` Next-WAM: Any-to-any World Action Model for Robotic Manipulation
 
-- 感知 · arxiv_ro · 3.3 天前
+- 感知 · arxiv_ro · 3.5 天前
 - [arXiv](https://arxiv.org/abs/2612.05971) · [PDF](https://arxiv.org/pdf/2612.05971v1)
 - Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to jointly reason over task intent, forecast…
 - 命中关键词：vla, embodied, manipulation
 
 - [ ] 已读
 
-### 5. `8.26` Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation
+### 8. `8.26` Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation
 
-- 感知 · arxiv_ro · 4.2 天前
+- 感知 · arxiv_ro · 4.4 天前
 - [arXiv](https://arxiv.org/abs/2612.04330) · [PDF](https://arxiv.org/pdf/2612.04330v1)
 - Robot manipulation requires reasoning about the geometry and articulation of a scene, yet the spatial assumptions behind candidate motions are often implicit. We present StageCraft, a training-free agentic framework that makes these assumptions inspectable by …
 - 命中关键词：manipulation, calibration, policy
 
 - [ ] 已读
 
-### 6. `8.26` Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action
+### 9. `8.26` Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action
 
-- 感知 · arxiv_ro · 4.3 天前
+- 感知 · arxiv_ro · 4.5 天前
 - [arXiv](https://arxiv.org/abs/2612.04141) · [PDF](https://arxiv.org/pdf/2612.04141v1)
 - Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating future world states to guide action prediction. However, exis…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 7. `8.26` PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation
+### 10. `8.26` PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation
 
-- 感知 · arxiv_ro · 4.3 天前
+- 感知 · arxiv_ro · 4.5 天前
 - [arXiv](https://arxiv.org/abs/2612.04051) · [PDF](https://arxiv.org/pdf/2612.04051v1)
 - Vision-language-action (VLA) models have made rapid progress in robotic manipulation, yet the policy acts with no sense of the pace at which its own execution unfolds, whether it is advancing, stalling, or has quietly gone wrong, especially for long-horizon ta…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 8. `8.26` EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands
+### 11. `8.26` Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection
 
-- 控制 · arxiv_ro · 4.4 天前
-- [arXiv](https://arxiv.org/abs/2612.03948) · [PDF](https://arxiv.org/pdf/2612.03948v1)
-- Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object intera…
-- 命中关键词：manipulation, dexterous, policy
-
-- [ ] 已读
-
-### 9. `8.26` Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection
-
-- 感知 · arxiv_ro · 4.4 天前
+- 感知 · arxiv_ro · 4.6 天前
 - [arXiv](https://arxiv.org/abs/2612.03777) · [PDF](https://arxiv.org/pdf/2612.03777v1)
 - A motion controller may reach several poses near an object, but a frozen Vision-Language-Action (VLA) policy can grasp reliably from some and fail from others. We study how to select a handoff pose suited to the downstream policy's grasp capability. Controlled…
 - 命中关键词：vla, grasp, policy
 
 - [ ] 已读
 
-### 10. `8.25` Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation
+### 12. `8.25` Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation
 
-- 控制 · arxiv_ro · 5.2 天前
+- 控制 · arxiv_ro · 5.4 天前
 - [arXiv](https://arxiv.org/abs/2612.02433) · [PDF](https://arxiv.org/pdf/2612.02433v1)
 - Imitation learning has enabled robot policies to perform diverse manipulation tasks from expert demonstrations. However, long-horizon tasks remain challenging because the policy must track task progress and reground the relevant objects as their roles change a…
 - 命中关键词：manipulation, imitation, policy
 
 - [ ] 已读
 
-### 11. `8.25` ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting
+### 13. `8.25` ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting
 
-- 控制 · arxiv_ro · 5.3 天前
+- 控制 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02194) · [PDF](https://arxiv.org/pdf/2612.02194v1)
 - Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization…
 - 命中关键词：manipulation, dexterous, policy
 
 - [ ] 已读
 
-### 12. `8.25` SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows
+### 14. `8.25` SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows
 
-- 感知 · arxiv_ro · 5.4 天前
+- 感知 · arxiv_ro · 5.6 天前
 - [arXiv](https://arxiv.org/abs/2612.01851) · [PDF](https://arxiv.org/pdf/2612.01851v1)
 - Reliable laboratory automation requires robot policies to coordinate material handling, apparatus manipulation, and dependent operations, yet their performance on extended physical workflows remains insufficiently characterized. We introduce SAGE-LabBench, a r…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 13. `8.24` LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
+### 15. `8.24` LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
 
-- 感知 · arxiv_ro · 6.2 天前
+- 感知 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41903) · [PDF](https://arxiv.org/pdf/2611.41903v1)
 - Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generat…
 - 命中关键词：embodied, manipulation, world model, policy
 
 - [ ] 已读
 
-### 14. `8.24` Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors
+### 16. `8.24` Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors
 
-- 控制 · arxiv_ro · 6.2 天前
+- 控制 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41803) · [PDF](https://arxiv.org/pdf/2611.41803v1) · [代码](https://github.com/AlvinYH/Art2Sim) · [主页](https://alvinyh.github.io/Art2Sim/)
 - Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain c…
 - 命中关键词：embodied, grasp, policy
 
 - [ ] 已读
 
-### 15. `8.24` RoMA: VLM as Universal Robot Policy via Environment Scaling
+### 17. `8.24` RoMA: VLM as Universal Robot Policy via Environment Scaling
 
-- 感知 · arxiv_ro · 6.2 天前
+- 感知 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41797) · [PDF](https://arxiv.org/pdf/2611.41797v1)
 - Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native ca…
 - 命中关键词：manipulation, world model, policy, isaac
 
 - [ ] 已读
 
-### 16. `8.24` Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections
+### 18. `8.24` Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections
 
-- 感知 · arxiv_ro · 6.2 天前
+- 感知 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41730) · [PDF](https://arxiv.org/pdf/2611.41730v1)
 - Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swapping the gripper's appearance and its physics separately reveal…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 17. `8.24` RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation
+### 19. `8.24` RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation
 
-- 感知 · arxiv_ro · 6.3 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41658) · [PDF](https://arxiv.org/pdf/2611.41658v1)
 - Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuo…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 18. `8.24` MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation
+### 20. `8.24` MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation
 
-- 感知 · arxiv_ro · 6.3 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41642) · [PDF](https://arxiv.org/pdf/2611.41642v1)
 - A household robot moving between work areas often needs to remember what it saw in one place to decide what to do in another. Many vision-language-action (VLA) policies use only the current observation, and evaluations of memory-augmented VLAs have focused lar…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 19. `8.24` Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
+### 21. `8.24` Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
 
-- 控制 · arxiv_ro · 6.3 天前
+- 控制 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41517) · [PDF](https://arxiv.org/pdf/2611.41517v1)
 - Learning from human motion data has enabled diverse embodied behaviors on flat ground, yet motion-only recordings omit the 3D geometry behind stairs, obstacles, and seats, forcing existing pipelines to filter out such clips or rely on costly scene capture. Tak…
 - 命中关键词：embodied, imitation, policy
 
 - [ ] 已读
 
-### 20. `8.21` CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+### 22. `8.21` CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
 
-- 感知 · arxiv_ro · 9.2 天前
+- 感知 · arxiv_ro · 9.4 天前
 - [arXiv](https://arxiv.org/abs/2611.37948) · [PDF](https://arxiv.org/pdf/2611.37948v1)
 - Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong r…
 - 命中关键词：vla, manipulation, dexterous, calibration
 
 - [ ] 已读
 
-### 21. `8.21` COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+### 23. `8.21` COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
 
-- 控制 · arxiv_ro · 9.2 天前
+- 控制 · arxiv_ro · 9.4 天前
 - [arXiv](https://arxiv.org/abs/2611.37941) · [PDF](https://arxiv.org/pdf/2611.37941v1)
 - Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vis…
 - 命中关键词：manipulation, dexterous, policy
 
 - [ ] 已读
 
-### 22. `8.21` Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
+### 24. `8.21` Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
 
-- 感知 · arxiv_ro · 9.2 天前
+- 感知 · arxiv_ro · 9.5 天前
 - [arXiv](https://arxiv.org/abs/2611.37799) · [PDF](https://arxiv.org/pdf/2611.37799v1)
 - Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key ad…
 - 命中关键词：embodied, manipulation, policy
 
 - [ ] 已读
 
-### 23. `8.21` Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models
+### 25. `8.21` Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models
 
-- 控制 · arxiv_ro · 9.3 天前
+- 控制 · arxiv_ro · 9.5 天前
 - [arXiv](https://arxiv.org/abs/2611.37740) · [PDF](https://arxiv.org/pdf/2611.37740v1)
 - Accurate simulation of deformable objects is im- portant for robotic manipulation tasks such as food handling and packaging. The Finite Element Method (FEM) is widely used for solid mechanics and grasp simulation, but its fixed mesh connectivity makes extreme …
 - 命中关键词：manipulation, calibration, grasp
 
 - [ ] 已读
 
-### 24. `8.21` RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation
+### 26. `8.21` RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation
 
-- 感知 · arxiv_ro · 9.3 天前
+- 感知 · arxiv_ro · 9.5 天前
 - [arXiv](https://arxiv.org/abs/2611.37700) · [PDF](https://arxiv.org/pdf/2611.37700v1)
 - Embodied AI is moving toward long-horizon loco-manipulation and large-scale pretraining, yet such data are costly to collect on real robots, which calls for generating whole-home scenes and trajectories automatically in simulation. We present RoboHome, a whole…
 - 命中关键词：embodied, manipulation, policy
 
 - [ ] 已读
 
-### 25. `8.21` How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents
+### 27. `8.20` How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents
 
-- 感知 · arxiv_ro · 9.4 天前
+- 感知 · arxiv_ro · 9.6 天前
 - [arXiv](https://arxiv.org/abs/2611.37509) · [PDF](https://arxiv.org/pdf/2611.37509v1)
 - Robot manipulation policies, from vision-language-action models (VLAs) and world-action models (WAMs) to, most recently, large language model (LLM) agents, now improve within months. However, each benchmark separates them only over a narrow range: older benchm…
 - 命中关键词：vla, embodied, manipulation, policy
 
 - [ ] 已读
 
-### 26. `8.20` TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics
+### 28. `8.19` TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics
 
-- 控制 · arxiv_ro · 10.4 天前
+- 控制 · arxiv_ro · 10.6 天前
 - [arXiv](https://arxiv.org/abs/2611.36064) · [PDF](https://arxiv.org/pdf/2611.36064v1)
 - Low-latency inference is essential for deploying autoregressive vision-language-action (VLA) models in robotic manipulation. However, existing acceleration methods often reduce computation without fully addressing the serial dependencies of action generation. …
 - 命中关键词：vla, manipulation, grasp
 
 - [ ] 已读
 
-### 27. `8.20` Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
+### 29. `8.19` Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
 
-- 感知 · arxiv_ro · 10.5 天前
+- 感知 · arxiv_ro · 10.7 天前
 - [arXiv](https://arxiv.org/abs/2611.35981) · [PDF](https://arxiv.org/pdf/2611.35981v1)
 - Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with object…
 - 命中关键词：vla, embodied, manipulation, policy
 
 - [ ] 已读
 
-### 28. `8.20` DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
+### 30. `8.19` DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
 
-- 控制 · arxiv_ro · 10.5 天前
+- 控制 · arxiv_ro · 10.7 天前
 - [arXiv](https://arxiv.org/abs/2611.35954) · [PDF](https://arxiv.org/pdf/2611.35954v1)
 - Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent intera…
 - 命中关键词：embodied, manipulation, dexterous
 
 - [ ] 已读
 
-### 29. `8.20` Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning
+### 31. `8.19` Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning
 
-- 控制 · arxiv_ro · 10.5 天前
+- 控制 · arxiv_ro · 10.7 天前
 - [arXiv](https://arxiv.org/abs/2611.35929) · [PDF](https://arxiv.org/pdf/2611.35929v1)
 - A central question in embodied intelligence is what physical structure must be represented for a learning system to acquire reliable real-world skills. We study this question through a two-year investigation of 22 contact-rich insertion tasks involving connect…
 - 命中关键词：embodied, manipulation, policy
 
 - [ ] 已读
 
-### 30. `8.19` Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping
+### 32. `8.19` Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping
 
-- 控制 · arxiv_ro · 10.6 天前
+- 控制 · arxiv_ro · 10.8 天前
 - [arXiv](https://arxiv.org/abs/2611.35840) · [PDF](https://arxiv.org/pdf/2611.35840v1)
 - Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object mask…
 - 命中关键词：vla, dexterous, grasp, policy
 
 - [ ] 已读
 
-### 31. `8.19` Boundary Fragility in Chunked Robot Manipulation and Post-Training
+### 33. `8.19` Boundary Fragility in Chunked Robot Manipulation and Post-Training
 
-- 控制 · arxiv_ro · 10.7 天前
+- 控制 · arxiv_ro · 10.9 天前
 - [arXiv](https://arxiv.org/abs/2611.35684) · [PDF](https://arxiv.org/pdf/2611.35684v1)
 - Foundation models for robot manipulation bridge slow inference and fast control by executing a chunk of future actions open-loop per query, yet frequently fail during fine contact, unseen resistance, and retries. Existing remedies assume open-loop errors accum…
 - 命中关键词：vla, manipulation, imitation, policy
 
 - [ ] 已读
 
-### 32. `8.19` SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices
+### 34. `8.19` SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices
 
-- 感知 · arxiv_ro · 10.8 天前
+- 感知 · arxiv_ro · 11.0 天前
 - [arXiv](https://arxiv.org/abs/2611.35507) · [PDF](https://arxiv.org/pdf/2611.35507v1)
 - Adapting vision-language-action (VLA) models to a deployment requires demonstrations that cover the states the policy actually visits, yet robot-executed human-in-the-loop methods rely on costly physical policy rollouts. We present SteerUMI, a cloud-edge frame…
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 33. `8.19` DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses
+### 35. `8.19` DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses
 
-- 控制 · arxiv_ro · 11.2 天前
+- 控制 · arxiv_ro · 11.4 天前
 - [arXiv](https://arxiv.org/abs/2611.34936) · [PDF](https://arxiv.org/pdf/2611.34936v1)
 - Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited control over the hand-object interaction…
 - 命中关键词：manipulation, dexterous, grasp, policy
 
 - [ ] 已读
 
-### 34. `8.19` Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
+### 36. `8.18` Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
 
-- 感知 · arxiv_ro · 11.2 天前
+- 感知 · arxiv_ro · 11.4 天前
 - [arXiv](https://arxiv.org/abs/2611.34778) · [PDF](https://arxiv.org/pdf/2611.34778v1)
 - Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. …
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 35. `8.19` Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution
+### 37. `8.18` Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution
 
-- 控制 · arxiv_ro · 11.3 天前
+- 控制 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34655) · [PDF](https://arxiv.org/pdf/2611.34655v1)
 - Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments. However, existing systems face two challenges. First, navigation remains too coarse for downstream manipulation, which often requires a precise…
 - 命中关键词：manipulation, dexterous, policy
 
 - [ ] 已读
 
-### 36. `8.18` Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models
+### 38. `8.18` Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models
 
-- 感知 · arxiv_ro · 11.5 天前
+- 感知 · arxiv_ro · 11.7 天前
 - [arXiv](https://arxiv.org/abs/2611.34288) · [PDF](https://arxiv.org/pdf/2611.34288v1)
 - Embodied world models aim to predict future interactions that are both visually realistic and physically consistent. Yet explicit 3D motion prediction alone does not guarantee that object structure and contact relationships are preserved. Beyond motion predict…
 - 命中关键词：embodied, world model, grasp
 
 - [ ] 已读
 
-### 37. `8.18` DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
+### 39. `8.18` DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training
 
-- 感知 · arxiv_ro · 11.5 天前
+- 感知 · arxiv_ro · 11.7 天前
 - [arXiv](https://arxiv.org/abs/2611.34287) · [PDF](https://arxiv.org/pdf/2611.34287v1)
 - We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training. The corpus contains 32,340 frames with synchronized RGB and actions across eight object categories, represented as …
 - 命中关键词：vla, manipulation, lerobot, policy
 
 - [ ] 已读
 
-### 38. `8.18` Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
+### 40. `8.18` Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
 
-- 控制 · arxiv_ro · 11.8 天前
+- 控制 · arxiv_ro · 12.0 天前
 - [arXiv](https://arxiv.org/abs/2611.33794) · [PDF](https://arxiv.org/pdf/2611.33794v1)
 - Self-improvement is now a practical recipe for embodied policies: a policy collects experience, is retrained, and is kept when a judge rates it higher. However, the judge is usually trained or chosen inside the same loop, so its evidence is not independent of …
 - 命中关键词：vla, embodied, manipulation, policy
 
 - [ ] 已读
 
-### 39. `8.18` PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+### 41. `8.17` PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
 
-- 控制 · arxiv_ro · 12.2 天前
+- 控制 · arxiv_ro · 12.4 天前
 - [arXiv](https://arxiv.org/abs/2611.33144) · [PDF](https://arxiv.org/pdf/2611.33144v1)
 - Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present Py…
 - 命中关键词：manipulation, dexterous, policy
 
 - [ ] 已读
 
-### 40. `8.17` DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation
+### 42. `8.17` DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation
 
-- 控制 · arxiv_ro · 12.4 天前
+- 控制 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32654) · [PDF](https://arxiv.org/pdf/2611.32654v1)
 - Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success. Recent world-action models (WAMs) extend vision-language-action (VLA) models with the first signal by jointly …
 - 命中关键词：vla, manipulation, dexterous, world model, policy
 
 - [ ] 已读
 
-### 41. `8.17` Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers
+### 43. `8.17` Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers
 
-- 控制 · arxiv_ro · 12.4 天前
+- 控制 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32582) · [PDF](https://arxiv.org/pdf/2611.32582v1)
 - Adding compliance to robot hands results in higher grasp quality and robust contact with the environment. Soft hands are inherently compliant, but are typically more complex to control and model than rigid equivalents. We extend prior work on soft-rigid hybrid…
 - 命中关键词：manipulation, dexterous, grasp
 
 - [ ] 已读
 
-### 42. `8.17` EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation
+### 44. `8.16` EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation
 
-- 控制 · arxiv_ro · 13.2 天前
+- 控制 · arxiv_ro · 13.4 天前
 - [arXiv](https://arxiv.org/abs/2611.31173) · [PDF](https://arxiv.org/pdf/2611.31173v1)
 - Long-horizon robotic manipulation demands reliable execution across interdependent stages, yet standalone World-Action Models (WAMs) suffer from compounding physical errors, while stateless Vision-Language Model (VLM) supervision incurs prohibitive chunkwise l…
 - 命中关键词：embodied, manipulation, grasp
 
 - [ ] 已读
 
-### 43. `8.16` NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly
+### 45. `8.16` NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly
 
-- 感知 · arxiv_ro · 13.2 天前
+- 感知 · arxiv_ro · 13.4 天前
 - [arXiv](https://arxiv.org/abs/2611.31099) · [PDF](https://arxiv.org/pdf/2611.31099v1)
 - Flow-matching vision-language-action (VLA) models such as $π_{0.5}$ re-encode the camera images and the instruction with a 2B-parameter backbone at every control step, and the feed-forward layers of this prefix account for most of its compute. A natural way to…
 - 命中关键词：vla, calibration, policy
 
 - [ ] 已读
 
-### 44. `8.16` Wrist-Camera Video Diffusion as Generalizable Robot Policies
+### 46. `8.16` Wrist-Camera Video Diffusion as Generalizable Robot Policies
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.31079) · [PDF](https://arxiv.org/pdf/2611.31079v1)
 - A generalist manipulation policy should perform new tasks, operate in unfamiliar scenes, and transfer skills across robot embodiments. We present Wrist Video Policy (WVP), a closed-loop manipulation framework that learns how manipulation unfolds through video …
 - 命中关键词：manipulation, hand-eye, policy
 
 - [ ] 已读
 
-### 45. `8.16` DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation
+### 47. `8.16` DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation
 
-- 控制 · arxiv_ro · 13.3 天前
+- 控制 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.30907) · [PDF](https://arxiv.org/pdf/2611.30907v1)
 - World models facilitate planning and control in robotic manipulation by enabling agents to anticipate the consequences of their actions. However, they typically rely on action-labelled interaction data that is costly to acquire and difficult to scale. These mo…
 - 命中关键词：manipulation, dexterous, world model
 
 - [ ] 已读
 
-### 46. `8.16` VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning
+### 48. `8.16` VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning
 
-- 控制 · arxiv_ro · 13.5 天前
+- 控制 · arxiv_ro · 13.7 天前
 - [arXiv](https://arxiv.org/abs/2611.30572) · [PDF](https://arxiv.org/pdf/2611.30572v1)
 - Scaling visuo-tactile policy learning is constrained by the high cost of real-world data collection and the difficulty of building realistic simulations. Generative models offer a scalable source of training data, yet useful demonstrations require plausible ta…
 - 命中关键词：manipulation, world model, policy
 
 - [ ] 已读
 
-### 47. `8.16` JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation
+### 49. `8.16` JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation
 
-- 感知 · arxiv_ro · 13.5 天前
+- 感知 · arxiv_ro · 13.7 天前
 - [arXiv](https://arxiv.org/abs/2611.30516) · [PDF](https://arxiv.org/pdf/2611.30516v1)
 - Demonstrations show how a task can be completed, but differences in embodiment, appearance, and execution speed make it difficult to identify the guidance relevant to the robot's current progress. We introduce JEPA-ICL, a vision-language-action framework that …
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 48. `8.16` EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?
+### 50. `8.16` EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?
 
-- 控制 · arxiv_ro · 13.5 天前
+- 控制 · arxiv_ro · 13.7 天前
 - [arXiv](https://arxiv.org/abs/2611.30490) · [PDF](https://arxiv.org/pdf/2611.30490v1)
 - Egocentric human manipulation data offer a scalable resource for training dexterous robot policies. However, how effectively robots can learn and benefit from these data remains unclear due to the embodiment gap between humans and robots. We present EgoStudy, …
 - 命中关键词：vla, manipulation, dexterous
 
 - [ ] 已读
 
-### 49. `8.16` SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation
+### 51. `8.16` SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation
 
-- 控制 · arxiv_ro · 13.6 天前
+- 控制 · arxiv_ro · 13.8 天前
 - [arXiv](https://arxiv.org/abs/2611.30363) · [PDF](https://arxiv.org/pdf/2611.30363v1)
 - Efficient robotic manipulation requires temporally coordinated actions with low inference latency. Multi-step diffusion and flow policies progressively refine action trajectories but require costly iterative inference, whereas one-step policies eliminate itera…
 - 命中关键词：vla, manipulation, calibration, policy
 
 - [ ] 已读
 
-### 50. `8.16` Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation
+### 52. `8.16` Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation
 
-- 感知 · arxiv_ro · 13.6 天前
+- 感知 · arxiv_ro · 13.8 天前
 - [arXiv](https://arxiv.org/abs/2611.30310) · [PDF](https://arxiv.org/pdf/2611.30310v1)
 - Multi-robot embodied systems are typically designed to collaborate by coordinating actions, sharing trajectories, or learning joint policies. We ask a complementary question: can collaboration emerge before decision-making, by first building a shared understan…
 - 命中关键词：embodied, world model, policy
 
 - [ ] 已读
 
-### 51. `8.13` Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design
+### 53. `8.13` Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design
 
-- 控制 · arxiv_ro · 16.2 天前
+- 控制 · arxiv_ro · 16.4 天前
 - [arXiv](https://arxiv.org/abs/2611.27967) · [PDF](https://arxiv.org/pdf/2611.27967v1)
 - Dexterous hand design demands repeated expert work across geometry, robot-description code, collision debugging, grasp initialization, and policy training. We present Task2Hand, a Skill: a specification package that turns a functional manipulation brief into a…
 - 命中关键词：manipulation, dexterous, grasp, policy
 
 - [ ] 已读
 
-### 52. `8.13` What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage
+### 54. `8.13` What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage
 
-- 感知 · arxiv_ro · 16.2 天前
+- 感知 · arxiv_ro · 16.4 天前
 - [arXiv](https://arxiv.org/abs/2611.27939) · [PDF](https://arxiv.org/pdf/2611.27939v1)
 - When a robot is damaged, it must decide which routes it can still afford, and the amount of risk it may accept can change from one mission to the next. We argue that whether a learned model helps such a robot depends on its decision interface, that is, on what…
 - 命中关键词：calibration, world model, policy
 
 - [ ] 已读
 
-### 53. `8.13` GenPA: Image Generators as Efficient Robot Policies
+### 55. `8.13` GenPA: Image Generators as Efficient Robot Policies
 
-- 感知 · arxiv_ro · 16.5 天前
+- 感知 · arxiv_ro · 16.7 天前
 - [arXiv](https://arxiv.org/abs/2611.27446) · [PDF](https://arxiv.org/pdf/2611.27446v1)
 - Pretrained visual generation models have shown great promise in robotic manipulation. However, a representative line of work still treats future visual prediction as the central link between visual generative pretraining and action learning, retaining it as a …
 - 命中关键词：vla, manipulation, policy
 
 - [ ] 已读
 
-### 54. `8.13` ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation
+### 56. `8.13` ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation
 
-- 控制 · arxiv_ro · 16.6 天前
+- 控制 · arxiv_ro · 16.8 天前
 - [arXiv](https://arxiv.org/abs/2611.27305) · [PDF](https://arxiv.org/pdf/2611.27305v1)
 - Completing a manipulation task does not establish that a robot follows the requested goal rather than a familiar routine. ManipScope is an evaluation-only diagnostic benchmark for robotic instruction following under changed task requirements. Built on RoboTwin…
 - 命中关键词：manipulation, grasp, policy
 
 - [ ] 已读
 
-### 55. `8.13` Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance
+### 57. `8.13` Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance
 
-- 控制 · arxiv_ro · 16.7 天前
+- 控制 · arxiv_ro · 16.9 天前
 - [arXiv](https://arxiv.org/abs/2611.27182) · [PDF](https://arxiv.org/pdf/2611.27182v1)
 - Agent harnesses are turn-based: the agent acts, waits for the result, then reasons. When the action invokes a pretrained robot policy, such as a vision-language-action (VLA) or world action model (WAM), the policy may react continuously to observations, but th…
 - 命中关键词：vla, manipulation, grasp, policy
 
 - [ ] 已读
 
-### 56. `8.10` Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures
+### 58. `8.09` Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures
 
-- 感知 · arxiv_ro · 3.4 天前
+- 感知 · arxiv_ro · 3.6 天前
 - [arXiv](https://arxiv.org/abs/2612.05836) · [PDF](https://arxiv.org/pdf/2612.05836v1)
 - Completing a manipulation sequence does not guarantee wet-lab task success: an agent may still spill a reagent, miss a target mass, or overshoot a titration endpoint. We therefore introduce a 20-task dual-arm simulation benchmark, called WET-OP Bench, which co…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 57. `8.08` GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
+### 59. `8.07` GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
 
-- 控制 · arxiv_ro · 5.2 天前
+- 控制 · arxiv_ro · 5.4 天前
 - [arXiv](https://arxiv.org/abs/2612.02290) · [PDF](https://arxiv.org/pdf/2612.02290v1)
 - Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated de…
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 58. `8.07` How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation
+### 60. `8.07` How Should Robots Act? Evaluating Preference-Aligned Mobile Manipulation
 
-- 控制 · arxiv_ro · 5.3 天前
+- 控制 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02116) · [PDF](https://arxiv.org/pdf/2612.02116v1)
 - Existing mobile manipulation benchmarks primarily evaluate terminal-state success, largely overlooking how robots execute tasks to meet user preferences. In household settings, user preferences govern intermediate decisions such as object selection, action ord…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 59. `8.07` Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
+### 61. `8.06` TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining
 
-- 感知 · arxiv_ro · 6.2 天前
+- 控制 · arxiv_ro · 2.7 天前
+- [arXiv](https://arxiv.org/abs/2612.07347) · [PDF](https://arxiv.org/pdf/2612.07347v1)
+- 3D kinematic retargeting transfers human hand motion across robot embodiments, yet tactile signals remain tied to the recording glove. Differences in sensing principles, taxel layouts, and surface coverage make transferring touch from gloves to robot hands dif…
+- 命中关键词：manipulation, dexterous
+
+- [ ] 已读
+
+### 62. `8.06` Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
+
+- 感知 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41846) · [PDF](https://arxiv.org/pdf/2611.41846v1) · [主页](https://galaxygeneralrobotics.github.io/Harness-2/)
 - Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, program…
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 60. `8.06` Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering
+### 63. `8.06` Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering
 
-- 感知 · arxiv_ro · 6.2 天前
+- 感知 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41729) · [PDF](https://arxiv.org/pdf/2611.41729v1)
 - Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where …
 - 命中关键词：embodied, world model
 
 - [ ] 已读
 
-### 61. `8.06` WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
+### 64. `8.06` WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
 
-- 感知 · arxiv_ro · 6.2 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41697) · [PDF](https://arxiv.org/pdf/2611.41697v1)
 - Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across dep…
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 62. `8.06` Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models
+### 65. `8.06` Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models
 
-- 感知 · arxiv_ro · 6.3 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41603) · [PDF](https://arxiv.org/pdf/2611.41603v1)
 - Vision-language-action (VLA) models carry a multi-billion-parameter language backbone onto the robot, where scarce, costly on-board memory limits deployment. Quantizing the backbone to 2-bit weights and 4-bit activations (W2A4) attacks this footprint but break…
 - 命中关键词：vla, calibration
 
 - [ ] 已读
 
-### 63. `8.03` Metric-VLA: Closing the Loop Between 3D Object Pose and Action
+### 66. `8.03` Metric-VLA: Closing the Loop Between 3D Object Pose and Action
 
-- 感知 · arxiv_ro · 9.2 天前
+- 感知 · arxiv_ro · 9.4 天前
 - [arXiv](https://arxiv.org/abs/2611.37830) · [PDF](https://arxiv.org/pdf/2611.37830v1)
 - Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as "move the bottle 10 cm to the right". Following these commands requires tracking the object's …
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 64. `8.02` SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation
+### 67. `8.02` SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation
 
-- 感知 · arxiv_ro · 10.7 天前
+- 感知 · arxiv_ro · 10.9 天前
 - [arXiv](https://arxiv.org/abs/2611.35591) · [PDF](https://arxiv.org/pdf/2611.35591v1)
 - Vision-language-action models inherit visual-semantic knowledge from pretrained vision-language models, yet remain vulnerable to distribution shifts in observations, instructions, and manipulation conditions. A key limitation is that pretrained VLMs lack expli…
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 65. `8.01` Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation
+### 68. `8.01` Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation
 
-- 感知 · arxiv_ro · 11.3 天前
+- 感知 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34538) · [PDF](https://arxiv.org/pdf/2611.34538v1)
 - Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied. We introduce the Dynamic Task Update Benchmark (DTU-Bench), evalua…
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 66. `8.01` WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics
+### 69. `8.01` WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics
 
-- 通用 · arxiv_ro · 11.5 天前
+- 通用 · arxiv_ro · 11.7 天前
 - [arXiv](https://arxiv.org/abs/2611.34130) · [PDF](https://arxiv.org/pdf/2611.34130v1)
 - World models are increasingly used in robotics to improve the performance of embodied models. Compared with general-purpose video generation, robotics places more stringent requirements on world models. Generated videos must satisfy fine-grained physical const…
 - 命中关键词：embodied, world model
 
 - [ ] 已读
 
-### 67. `8.00` AG-WAM: Attention-Guided World Action Model for Accurate and Efficient Robot Manipulation
+### 70. `8.00` AG-WAM: Attention-Guided World Action Model for Accurate and Efficient Robot Manipulation
 
-- 控制 · arxiv_ro · 12.4 天前
+- 控制 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32722) · [PDF](https://arxiv.org/pdf/2611.32722v1)
 - Recently developed World Action Models (WAMs) jointly predict future observations and robot actions, providing predictive context for control. However, existing WAMs typically learn implicit attention allocation with limited explicit action-relevant attention …
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 68. `8.00` MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory
+### 71. `8.00` MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory
 
-- 感知 · arxiv_ro · 12.4 天前
+- 感知 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32564) · [PDF](https://arxiv.org/pdf/2611.32564v1)
 - In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates. However, existing robotic ICL methods either rely on large-scale pretraining constrained by scarce, costly robot interaction data or requ…
 - 命中关键词：vla, manipulation
 
 - [ ] 已读
 
-### 69. `7.99` RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+### 72. `7.99` RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
 
-- 控制 · arxiv_ro · 13.3 天前
+- 控制 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.31002) · [PDF](https://arxiv.org/pdf/2611.31002v1)
 - Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence. Yet unlike software engineering, where massive executable environments power post-t…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 70. `7.99` Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?
+### 73. `7.99` Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.30836) · [PDF](https://arxiv.org/pdf/2611.30836v1)
 - Embodied vision systems rely on complementary sensors to perceive and act as conditions change. Even models that accept arbitrary sensor subsets can exhibit negative fusion: adding a sensor increases prediction error. We propose MakeSense, a multimodal fusion …
 - 命中关键词：embodied, world model
 
 - [ ] 已读
 
-### 71. `7.99` SWEEP-Bench: Do Embodied Policies Act on the Speed They See?
+### 74. `7.99` SWEEP-Bench: Do Embodied Policies Act on the Speed They See?
 
-- 感知 · arxiv_ro · 13.4 天前
+- 感知 · arxiv_ro · 13.6 天前
 - [arXiv](https://arxiv.org/abs/2611.30637) · [PDF](https://arxiv.org/pdf/2611.30637v1) · [代码](https://github.com/Damin3927/SWEEP-Bench) · [主页](http://damin3927.github.io/SWEEP-Bench)
 - Robot policies must adapt to the speed of moving objects, yet existing benchmarks rarely measure this ability across diverse tasks and speeds. We introduce SWEEP-Bench, a simulation benchmark with 80 conveyor-belt manipulation tasks spanning 16 skill categorie…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 72. `7.99` RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation
+### 75. `7.99` RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation
 
-- 控制 · arxiv_ro · 13.5 天前
+- 控制 · arxiv_ro · 13.7 天前
 - [arXiv](https://arxiv.org/abs/2611.30555) · [PDF](https://arxiv.org/pdf/2611.30555v1)
 - Precise language control requires embodied models to follow instructions governing both task outcomes and execution. Although recent methods train policies to follow increasingly detailed commands, existing benchmarks often assess instruction following alongsi…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 73. `7.98` DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data
+### 76. `7.98` DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data
 
-- 控制 · hf_papers · 12.0 天前
+- 控制 · hf_papers · 12.2 天前
 - [arXiv](https://arxiv.org/abs/2611.33579) · [PDF](https://arxiv.org/pdf/2611.33579) · [代码](https://github.com/wongyun-yu/DexEngine) · [主页](https://wongyun-yu.github.io/dexengine/)
 - A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently a…
 - 命中关键词：manipulation, dexterous
 
 - [ ] 已读
 
-### 74. `7.96` Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation
+### 77. `7.96` Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation
 
-- 控制 · arxiv_ro · 16.4 天前
+- 控制 · arxiv_ro · 16.6 天前
 - [arXiv](https://arxiv.org/abs/2611.27689) · [PDF](https://arxiv.org/pdf/2611.27689v1)
 - Vision-language model (VLM)-based agents offer a promising approach to robotic manipulation, yet remain limited by inadequate memory organization, uncertain failure attribution, and limited reuse of execution experience. We propose Embodied-Harness, a dual-age…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 75. `7.92` WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
+### 78. `7.92` WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
 
-- 控制 · arxiv_ro · 3.2 天前
+- 控制 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06185) · [PDF](https://arxiv.org/pdf/2612.06185v1)
 - Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embod…
 - 命中关键词：manipulation, dexterous
 
 - [ ] 已读
 
-### 76. `7.84` GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation
+### 79. `7.84` GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation
 
-- 感知 · arxiv_ro · 10.4 天前
+- 感知 · arxiv_ro · 10.6 天前
 - [arXiv](https://arxiv.org/abs/2611.36051) · [PDF](https://arxiv.org/pdf/2611.36051v1)
 - Grounding ambiguous references such as ``bring me this one'' is challenging when similar objects are present and the target lies outside the robot's view. We present GazeSplat, a gaze--speech mobile manipulation framework that binds user gaze to persistent obj…
 - 命中关键词：manipulation, calibration
 
 - [ ] 已读
 
-### 77. `7.84` ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking
+### 80. `7.84` Cléo: From Robot-Use To Robot-Dev Agents
 
-- 通用 · arxiv_ro · 11.3 天前
+- 控制 · arxiv_ro · 2.4 天前
+- [arXiv](https://arxiv.org/abs/2612.07934) · [PDF](https://arxiv.org/pdf/2612.07934v1)
+- Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-d…
+- 命中关键词：manipulation, policy
+
+- [ ] 已读
+
+### 81. `7.83` ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking
+
+- 通用 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34741) · [PDF](https://arxiv.org/pdf/2611.34741v1)
 - Robot trajectories naturally decompose into variable-length phases with distinct semantic intents, such as reaching, grasping, and lifting. However, training policies to minimize MSE treats all actions as equal, obscuring their semantic structure. While latent…
 - 命中关键词：vla, imitation
 
 - [ ] 已读
 
-### 78. `7.83` BOT-Scale: A Traceable Evaluation Methodology for Robotic Manipulation
+### 82. `7.83` TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation
 
-- 感知 · arxiv_ro · 11.4 天前
+- 感知 · arxiv_ro · 2.4 天前
+- [arXiv](https://arxiv.org/abs/2612.07906) · [PDF](https://arxiv.org/pdf/2612.07906v1)
+- Long-horizon robotic manipulation requires consistent event intent across action chunks and control that responds to changes in execution tempo. Semantic events and action chunks operate at different timescales: one event can span multiple chunks, while the re…
+- 命中关键词：manipulation, policy
+
+- [ ] 已读
+
+### 83. `7.83` BOT-Scale: A Traceable Evaluation Methodology for Robotic Manipulation
+
+- 感知 · arxiv_ro · 11.6 天前
 - [arXiv](https://arxiv.org/abs/2611.34297) · [PDF](https://arxiv.org/pdf/2611.34297v1)
 - A successful manipulation rollout can still involve a mid-task object drop or a placement deviation. Existing evaluators reduce such deviations to a single score or attach explanations computed separately; the score itself explains neither its basis nor what t…
 - 命中关键词：manipulation, calibration
 
 - [ ] 已读
 
-### 79. `7.82` ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation
+### 84. `7.82` ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation
 
-- 控制 · arxiv_ro · 12.5 天前
+- 控制 · arxiv_ro · 12.7 天前
 - [arXiv](https://arxiv.org/abs/2611.32476) · [PDF](https://arxiv.org/pdf/2611.32476v1)
 - Tactile sensing is essential for contact-rich robotic manipulation, but existing visuo-tactile simulators trade physical fidelity for scalability, and benchmarks largely focus on two-finger grippers. We present ViTacLab, a framework comprising ViTacSim, ViTacB…
 - 命中关键词：manipulation, dexterous
 
 - [ ] 已读
 
-### 80. `7.82` Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation
+### 85. `7.82` Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation
 
-- 感知 · hf_papers · 10.0 天前
+- 感知 · hf_papers · 10.2 天前
 - [arXiv](https://arxiv.org/abs/2611.37211) · [PDF](https://arxiv.org/pdf/2611.37211) · [主页](https://fascetta.github.io/SPELL/)
 - Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, a…
 - 命中关键词：vla, manipulation, imitation, policy, isaac
 
 - [ ] 已读
 
-### 81. `7.81` CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors
+### 86. `7.81` CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors
 
-- 控制 · arxiv_ro · 13.5 天前
+- 控制 · arxiv_ro · 13.7 天前
 - [arXiv](https://arxiv.org/abs/2611.30449) · [PDF](https://arxiv.org/pdf/2611.30449v1)
 - Coordinating locomotion and dexterous manipulation is fundamental to humanoid robots operating in human environments. A key challenge is learning motion priors from diverse data and using them effectively for coordinated robot control. We present CHAMP, a unif…
 - 命中关键词：manipulation, dexterous
 
 - [ ] 已读
 
-### 82. `7.78` SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning
+### 87. `7.78` SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning
 
-- 感知 · arxiv_ro · 16.4 天前
+- 感知 · arxiv_ro · 16.6 天前
 - [arXiv](https://arxiv.org/abs/2611.27639) · [PDF](https://arxiv.org/pdf/2611.27639v1)
 - Latent world models plan by rolling out hundreds of candidate action sequences through a transformer predictor, so a single decision can take tens of seconds. Existing accelerations prune spatial tokens as in vision-language models, yet a sampling-based planne…
 - 命中关键词：manipulation, world model
 
 - [ ] 已读
 
-### 83. `7.74` RUIBench: What Makes a Good Robot-Use Interface?
+### 88. `7.74` RUIBench: What Makes a Good Robot-Use Interface?
 
-- 控制 · hf_papers · 14.0 天前
+- 控制 · hf_papers · 14.2 天前
 - [arXiv](https://arxiv.org/abs/2611.31115) · [PDF](https://arxiv.org/pdf/2611.31115) · [代码](https://github.com/showlab/RUIBench) · [主页](https://showlab.github.io/RUIBench/)
 - Foundation models can reason about complex physical tasks, yet translating this intelligence into reliable robot execution remains challenging. We argue that a critical, often overlooked factor is the robot-use interface (RUI), which determines how agents expr…
 - 命中关键词：embodied, manipulation
 
 - [ ] 已读
 
-### 84. `7.73` ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation
+### 89. `7.74` AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction
 
-- 感知 · arxiv_ro · 4.5 天前
+- 感知 · arxiv_ro · 2.6 天前
+- [arXiv](https://arxiv.org/abs/2612.07435) · [PDF](https://arxiv.org/pdf/2612.07435v1)
+- Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integ…
+- 命中关键词：manipulation, policy
+
+- [ ] 已读
+
+### 90. `7.73` ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation
+
+- 感知 · arxiv_ro · 4.7 天前
 - [arXiv](https://arxiv.org/abs/2612.03729) · [PDF](https://arxiv.org/pdf/2612.03729v1)
 - Vision-language agents for mobile manipulation are increasingly distilled from frontier models into compact students for local deployment, yet prevailing training treats the teacher's reply to a failed skill as ground truth rather than as an untested answer. E…
 - 命中关键词：manipulation, imitation
 
 - [ ] 已读
 
-### 85. `7.72` SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation
+### 91. `7.72` SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation
 
-- 控制 · arxiv_ro · 5.3 天前
+- 控制 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02078) · [PDF](https://arxiv.org/pdf/2612.02078v1)
 - World-action models (WAMs) jointly learn robot actions and visual dynamics for manipulation. When trained through imitation, these models can learn to complete tasks successfully but still inherit the slow pace of demonstrations, prolonging task-completion tim…
 - 命中关键词：manipulation, imitation
 
 - [ ] 已读
 
-### 86. `7.71` WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation
+### 92. `7.71` WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation
 
-- 控制 · arxiv_ro · 6.2 天前
+- 控制 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41757) · [PDF](https://arxiv.org/pdf/2611.41757v1)
 - Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which canno…
 - 命中关键词：embodied, policy
 
 - [ ] 已读
 
-### 87. `7.71` RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience
+### 93. `7.71` RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience
 
-- 感知 · arxiv_ro · 6.3 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41672) · [PDF](https://arxiv.org/pdf/2611.41672v1)
 - Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future sta…
 - 命中关键词：vla, policy
 
 - [ ] 已读
 
-### 88. `7.71` Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA
+### 94. `7.71` Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA
 
-- 感知 · arxiv_ro · 6.3 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41640) · [PDF](https://arxiv.org/pdf/2611.41640v1)
 - Interpretability methods can now read what a model will say before it says it. The Jacobian lens (J-lens) reads representations that its authors argue constitute a global workspace in LLMs. However, whether this workspace extends to physical action remains unc…
 - 命中关键词：vla, policy
 
 - [ ] 已读
 
-### 89. `7.67` GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation
+### 95. `7.67` StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
 
-- 感知 · arxiv_ro · 10.5 天前
+- 感知 · arxiv_cv · 2.4 天前
+- [arXiv](https://arxiv.org/abs/2612.07985) · [PDF](https://arxiv.org/pdf/2612.07985v1)
+- Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading…
+- 命中关键词：manipulation, grasp, policy
+
+- [ ] 已读
+
+### 96. `7.67` GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation
+
+- 感知 · arxiv_ro · 10.7 天前
 - [arXiv](https://arxiv.org/abs/2611.35867) · [PDF](https://arxiv.org/pdf/2611.35867v1)
 - Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness. Large 3D vision foundation models can recover rich geometric priors directly from multi-view RGB observations, but their high computa…
 - 命中关键词：manipulation, imitation
 
 - [ ] 已读
 
-### 90. `7.66` Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures
+### 97. `7.66` BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
 
-- 控制 · arxiv_ro · 11.7 天前
+- 控制 · arxiv_ro · 2.8 天前
+- [arXiv](https://arxiv.org/abs/2612.07080) · [PDF](https://arxiv.org/pdf/2612.07080v1)
+- The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot controllers, and we scale per-task effort by forking parallel a…
+- 命中关键词：manipulation, policy
+
+- [ ] 已读
+
+### 98. `7.66` Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures
+
+- 控制 · arxiv_ro · 11.9 天前
 - [arXiv](https://arxiv.org/abs/2611.33925) · [PDF](https://arxiv.org/pdf/2611.33925v1)
 - Robot world models are increasingly used to evaluate and plan policies, yet robot training data are dominated by successful demonstrations. Off the happy path, when a grasp is misaligned or mistimed and the object is pushed, tilted, or slips, their predictions…
 - 命中关键词：manipulation, grasp
 
 - [ ] 已读
 
-### 91. `7.66` iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control
+### 99. `7.66` iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control
 
-- 控制 · arxiv_ro · 11.7 天前
+- 控制 · arxiv_ro · 11.9 天前
 - [arXiv](https://arxiv.org/abs/2611.33922) · [PDF](https://arxiv.org/pdf/2611.33922v1)
 - Flow-based generative policies offer expressive action modeling for embodied control, yet achieving efficient one-step generation under reward-driven policy optimization remains challenging. In particular, evolving action distributions during online reinforcem…
 - 命中关键词：embodied, policy
 
 - [ ] 已读
 
-### 92. `7.66` FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers
+### 100. `7.65` FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers
 
-- 感知 · arxiv_ro · 11.8 天前
+- 感知 · arxiv_ro · 12.0 天前
 - [arXiv](https://arxiv.org/abs/2611.33769) · [PDF](https://arxiv.org/pdf/2611.33769v1)
 - Human takeovers offer corrective supervision for vision-language-action (VLA) policies, but their contribution to offline post-training must be separated from that of continued optimization. We introduce FailPoint-X, a benchmark for offline VLA post-training w…
 - 命中关键词：vla, policy
 
 - [ ] 已读
 
-### 93. `7.65` EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation
+### 101. `7.65` EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation
 
-- 通用 · arxiv_ro · 12.4 天前
+- 通用 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32534) · [PDF](https://arxiv.org/pdf/2611.32534v1)
 - Training and evaluating robots across diverse tasks requires a supply of simulation environments suited to those tasks. While recent scene and task generators offer a promising way to expand this supply, delivering a usable task environment still faces two pra…
 - 命中关键词：embodied, policy
 
 - [ ] 已读
 
-### 94. `7.64` ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation
+### 102. `7.64` ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.31053) · [PDF](https://arxiv.org/pdf/2611.31053v1) · [代码](https://github.com/xuyicheng-zju/ReWeave) · [主页](https://xuyicheng-zju.github.io/ReWeave/)
 - Long-horizon embodied tasks involve physical dependencies that may only become clear through interaction. As task understanding deepens, past trials can reveal new information for adaptation and transfer. However, coarse progress feedback cannot identify which…
 - 命中关键词：embodied, policy
 
 - [ ] 已读
 
-### 95. `7.64` LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models
+### 103. `7.64` LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models
 
-- 感知 · hf_papers · 18.0 天前
+- 感知 · hf_papers · 18.2 天前
 - [arXiv](https://arxiv.org/abs/2611.25460) · [PDF](https://arxiv.org/pdf/2611.25460) · [主页](https://baidu-baige.github.io/LoongForge/)
 - Training Vision-Language-Action (VLA) models and World-Action Models (WAMs) is computationally expensive, while their heterogeneous architectures and fragmented training stacks make system optimizations difficult to reuse across models. To address these challe…
 - 命中关键词：vla, embodied
 
 - [ ] 已读
 
-### 96. `7.64` Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero
+### 104. `7.64` Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero
 
-- 感知 · arxiv_ro · 13.5 天前
+- 感知 · arxiv_ro · 13.7 天前
 - [arXiv](https://arxiv.org/abs/2611.30550) · [PDF](https://arxiv.org/pdf/2611.30550v1)
 - Vision-language-action (VLA) policies can execute individual skills but fail to complete tasks that require combining several of them. In our audit of Xiaomi-Robotics-1, an estimated 43\% of failures involve choosing the wrong target or losing track of task pr…
 - 命中关键词：vla, policy
 
 - [ ] 已读
 
-### 97. `7.61` An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory
+### 105. `7.61` An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory
 
-- 感知 · arxiv_ro · 16.3 天前
+- 感知 · arxiv_ro · 16.5 天前
 - [arXiv](https://arxiv.org/abs/2611.27782) · [PDF](https://arxiv.org/pdf/2611.27782v1)
 - Linear manufacturing typically operates in highly structured settings with standardized objects, allowing robots to execute pre-programmed motions based on precise models. In contrast, circular manufacturing involves dynamic and less controlled environments, w…
 - 命中关键词：manipulation, grasp
 
 - [ ] 已读
 
-### 98. `7.61` EZCAM: Data, Benchmark, and Policy for Embodied Photography
+### 106. `7.61` EZCAM: Data, Benchmark, and Policy for Embodied Photography
 
-- 控制 · hf_papers · 7.0 天前
+- 控制 · hf_papers · 7.2 天前
 - [arXiv](https://arxiv.org/abs/2611.40699) · [PDF](https://arxiv.org/pdf/2611.40699) · [代码](https://github.com/SHAILAB-IPEC/EZCAM) · [主页](https://openfly.art/)
 - Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Pho…
 - 命中关键词：embodied, policy
 
 - [ ] 已读
 
-### 99. `7.60` Embodied Interaction Policy: A Unified Model for Full-Duplex Human-Robot Interaction
+### 107. `7.60` Embodied Interaction Policy: A Unified Model for Full-Duplex Human-Robot Interaction
 
-- 通用 · arxiv_ro · 16.6 天前
+- 通用 · arxiv_ro · 16.8 天前
 - [arXiv](https://arxiv.org/abs/2611.27327) · [PDF](https://arxiv.org/pdf/2611.27327v1)
 - Real-time human-robot social interaction requires continuous coordination between speech and physical behavior. Existing systems often separate interaction agents from motion generation, complicating coordination as conversational states change. We propose \te…
 - 命中关键词：embodied, policy
 
 - [ ] 已读
 
-### 100. `7.57` SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
+### 108. `7.57` SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning
 
-- 感知 · arxiv_ro · 3.2 天前
+- 感知 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06289) · [PDF](https://arxiv.org/pdf/2612.06289v1)
 - Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing ho…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 101. `7.57` RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
+### 109. `7.57` RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
 
-- 控制 · arxiv_ro · 3.2 天前
+- 控制 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06159) · [PDF](https://arxiv.org/pdf/2612.06159v1)
 - Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level …
 - 命中关键词：world model, policy
 
 - [ ] 已读
 
-### 102. `7.57` LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
+### 110. `7.57` LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts
 
-- 控制 · arxiv_ro · 3.2 天前
+- 控制 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06147) · [PDF](https://arxiv.org/pdf/2612.06147v1)
 - A deployed generalist robot policy continually produces rollouts that can be used to improve its performance. The key question is how to train on these rollouts when they mix successes and failures. Imitating only the successful rollouts gives limited gain bec…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 103. `7.57` SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation
+### 111. `7.57` SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation
 
-- 感知 · arxiv_ro · 3.3 天前
+- 感知 · arxiv_ro · 3.5 天前
 - [arXiv](https://arxiv.org/abs/2612.06044) · [PDF](https://arxiv.org/pdf/2612.06044v1)
 - Tactile sensing is crucial for contact-rich manipulation, yet conventional approaches rely on dedicated tactile encoders and explicit visuotactile fusion, often coupling policies to sensor-specific representations. We introduce SeeingTouch, a tactile-to-visual…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 104. `7.56` Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision
+### 112. `7.56` Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision
 
-- 感知 · arxiv_ro · 4.3 天前
+- 感知 · arxiv_ro · 4.5 天前
 - [arXiv](https://arxiv.org/abs/2612.04008) · [PDF](https://arxiv.org/pdf/2612.04008v1)
 - Long-horizon mobile manipulation requires coordination between learned action skills, task context, and feedback about physical outcomes. We present Cog-WM Long-Horizon Mobile Manipulation (LHMM), a framework connecting an XR1 executor to a language-model plan…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 105. `7.55` Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators
+### 113. `7.55` Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators
 
-- 控制 · arxiv_ro · 5.2 天前
+- 控制 · arxiv_ro · 5.4 天前
 - [arXiv](https://arxiv.org/abs/2612.02316) · [PDF](https://arxiv.org/pdf/2612.02316v1)
 - Selective intervention could enable one operator to support multiple autonomous manipulators while collecting demonstrations for policy learning. This requires scene understanding, effective corrections, and timely assistance, yet these requirements are rarely…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 106. `7.55` LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation
+### 114. `7.55` LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation
 
-- 控制 · arxiv_ro · 5.3 天前
+- 控制 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02179) · [PDF](https://arxiv.org/pdf/2612.02179v1)
 - Existing robotic manipulation benchmarks typically treat illumination as a coarse distribution shift, obscuring factor-specific failures and the targeted benefits of training-time lighting augmentation. We introduce LiRA-Bench, a fine-grained benchmark for ill…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 107. `7.54` Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model
+### 115. `7.54` Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model
 
-- 感知 · arxiv_ro · 6.2 天前
+- 感知 · arxiv_ro · 6.4 天前
 - [arXiv](https://arxiv.org/abs/2611.41771) · [PDF](https://arxiv.org/pdf/2611.41771v1)
 - Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator ste…
 - 命中关键词：world model, policy
 
 - [ ] 已读
 
-### 108. `7.54` RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures
+### 116. `7.54` RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures
 
-- 控制 · arxiv_ro · 6.3 天前
+- 控制 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41560) · [PDF](https://arxiv.org/pdf/2611.41560v1)
 - Recent work has suggested that failed trajectories capture a broader range of policy behaviors than successful demonstrations. However, large-scale failure data spanning diverse manipulation tasks with fine-grained, event-level annotations remain underexplored…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 109. `7.51` CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation
+### 117. `7.50` CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation
 
-- 感知 · arxiv_ro · 9.4 天前
+- 感知 · arxiv_ro · 9.6 天前
 - [arXiv](https://arxiv.org/abs/2611.37396) · [PDF](https://arxiv.org/pdf/2611.37396v1)
 - Bimanual manipulation requires two arms to divide roles over time, track task progress, and ground actions in a shared scene. Policies that map a joint observation to a joint action couple the two arms inside a single network, so neither agent can be perturbed…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 110. `7.49` SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator
+### 118. `7.48` SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator
 
-- 控制 · arxiv_ro · 11.3 天前
+- 控制 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34750) · [PDF](https://arxiv.org/pdf/2611.34750v1) · [主页](https://serenos.github.io/solve-website)
 - LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 111. `7.49` Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain
+### 119. `7.48` Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain
 
-- 感知 · arxiv_ro · 11.3 天前
+- 感知 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34569) · [PDF](https://arxiv.org/pdf/2611.34569v1)
 - Humanoid robots on deformable elastic terrains face a surface whose position and motion are coupled in space and time: deflection and rebound persist between contacts, and load at one foothold alters the support at others, so training must capture how each con…
 - 命中关键词：calibration, policy
 
 - [ ] 已读
 
-### 112. `7.48` WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models
+### 120. `7.48` WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models
 
-- 感知 · arxiv_ro · 11.5 天前
+- 感知 · arxiv_ro · 11.7 天前
 - [arXiv](https://arxiv.org/abs/2611.34124) · [PDF](https://arxiv.org/pdf/2611.34124v1)
 - World-action models (WAMs) couple future imagination with action generation, but they execute every action chunk while ignoring the potential risk. To fill this gap, we present WAtcher, a safety-aware world-action framework in which the policy imagines the out…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 113. `7.48` CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation
+### 121. `7.48` CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation
 
-- 感知 · arxiv_ro · 11.6 天前
+- 感知 · arxiv_ro · 11.8 天前
 - [arXiv](https://arxiv.org/abs/2611.34117) · [PDF](https://arxiv.org/pdf/2611.34117v1)
 - We present CoTacWAM, a world-action model that learns shared contact semantics between wrist vision and touch, achieving the best observed performance in our nominal manipulation and missing-input evaluations. The two modalities observe the same local interact…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 114. `7.48` SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
+### 122. `7.48` SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
 
-- 控制 · arxiv_ro · 11.7 天前
+- 控制 · arxiv_ro · 11.9 天前
 - [arXiv](https://arxiv.org/abs/2611.33915) · [PDF](https://arxiv.org/pdf/2611.33915v1) · [代码](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation) · [主页](https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/)
 - General-purpose multimodal foundation models enable robots to adapt during deployment from observations and execution feedback, without task-specific demonstrations or training. However, the robot retains what it learns only in the model's working context. Onc…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 115. `7.48` Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid
+### 123. `7.48` Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid
 
-- 控制 · arxiv_ro · 11.7 天前
+- 控制 · arxiv_ro · 11.9 天前
 - [arXiv](https://arxiv.org/abs/2611.33828) · [PDF](https://arxiv.org/pdf/2611.33828v1)
 - Through pivot walking, humans can transport objects that are too heavy to lift. Previous humanoid studies have relied on planned sequences in which object manipulation and stepping are executed separately and the object is brought to rest between successive ro…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 116. `7.48` Exploratory Midtraining for Robot Policies
+### 124. `7.47` Exploratory Midtraining for Robot Policies
 
-- 控制 · arxiv_ro · 12.2 天前
+- 控制 · arxiv_ro · 12.4 天前
 - [arXiv](https://arxiv.org/abs/2611.33130) · [PDF](https://arxiv.org/pdf/2611.33130v1)
 - Robot policies predominantly learn from human-collected data emphasizing competent behavior, limiting coverage of the low-level behaviors needed to support autonomous improvement. We study how a form of midtraining can be used to build coverage over diverse lo…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 117. `7.48` DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking
+### 125. `7.47` DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking
 
-- 控制 · arxiv_ro · 12.3 天前
+- 控制 · arxiv_ro · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.32944) · [PDF](https://arxiv.org/pdf/2611.32944v1)
 - Whole-body motion tracking enables humanoid robots to reproduce diverse skills from human demonstrations. Existing model-free reinforcement learning methods either distill motion specialists into a single policy at the cost of performance or train a generalist…
 - 命中关键词：world model, policy
 
 - [ ] 已读
 
-### 118. `7.47` Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning
+### 126. `7.47` Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning
 
-- 感知 · arxiv_ro · 12.3 天前
+- 感知 · arxiv_ro · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.32813) · [PDF](https://arxiv.org/pdf/2611.32813v1)
 - Long-horizon manipulation requires robots to translate task intent into physical interactions as the scene changes. Vision-language models (VLMs) offer semantic and spatial reasoning, while visuomotor policies provide fine-grained control. Yet ambiguous goals …
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 119. `7.47` Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation
+### 127. `7.47` Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation
 
-- 感知 · arxiv_ro · 12.3 天前
+- 感知 · arxiv_ro · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.32797) · [PDF](https://arxiv.org/pdf/2611.32797v1)
 - We present the Screw Attention Policy, a geometry-centric manipulation framework that supplies task geometry explicitly and learns only execution. The policy operates on object poses, relative SE(3) transforms, and joint screw axes provided by perception and r…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 120. `7.47` ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning
+### 128. `7.47` ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning
 
-- 感知 · arxiv_ro · 12.4 天前
+- 感知 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32639) · [PDF](https://arxiv.org/pdf/2611.32639v1)
 - Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenec…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 121. `7.47` Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation
+### 129. `7.47` Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation
 
-- 控制 · arxiv_ro · 12.4 天前
+- 控制 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32533) · [PDF](https://arxiv.org/pdf/2611.32533v1)
 - General-purpose robotic manipulation requires task reasoning, failure recovery, and precise control, yet limited manipulation data make these abilities difficult to obtain from a single policy. Recent multimodal agents show promise in task reasoning and recove…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 122. `7.47` ACAP: Asynchronous Coding Agents for Efficient Robot Control
+### 130. `7.46` Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
 
-- 控制 · arxiv_ro · 13.2 天前
+- 感知 · arxiv_cv · 2.5 天前
+- [arXiv](https://arxiv.org/abs/2612.07823) · [PDF](https://arxiv.org/pdf/2612.07823v1)
+- Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing m…
+- 命中关键词：embodied, manipulation
+
+- [ ] 已读
+
+### 131. `7.46` ACAP: Asynchronous Coding Agents for Efficient Robot Control
+
+- 控制 · arxiv_ro · 13.4 天前
 - [arXiv](https://arxiv.org/abs/2611.31205) · [PDF](https://arxiv.org/pdf/2611.31205v1)
 - Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot a…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 123. `7.46` Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
+### 132. `7.46` Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
 
-- 感知 · arxiv_ro · 13.2 天前
+- 感知 · arxiv_ro · 13.4 天前
 - [arXiv](https://arxiv.org/abs/2611.31098) · [PDF](https://arxiv.org/pdf/2611.31098v1)
 - Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, …
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 124. `7.46` Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation
+### 133. `7.46` Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.30963) · [PDF](https://arxiv.org/pdf/2611.30963v1)
 - Robotic manipulation policies can improve action prediction by anticipating how objects move and how their spatial relationships change. World Action Models (WAMs) learn to predict future visual observations, but their training objectives typically leave the u…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 125. `7.46` HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation
+### 134. `7.46` HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation
 
-- 感知 · arxiv_ro · 13.4 天前
+- 感知 · arxiv_ro · 13.6 天前
 - [arXiv](https://arxiv.org/abs/2611.30813) · [PDF](https://arxiv.org/pdf/2611.30813v1) · [代码](https://github.com/KolaKivy/HIVE-Bench)
 - Pretrained vision is a common start for robot learning, but most comparisons still score one pooled vector from a third-person image. Bimanual policies instead read dense patch tokens from cameras on the robot. We introduce HIVE-Bench: one shared flow-matching…
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 126. `7.43` Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking
+### 135. `7.43` Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking
 
-- 感知 · arxiv_ro · 16.4 天前
+- 感知 · arxiv_ro · 16.6 天前
 - [arXiv](https://arxiv.org/abs/2611.27648) · [PDF](https://arxiv.org/pdf/2611.27648v1)
 - Training a humanoid motion tracker by backpropagating imagined returns through a learned world model is fast, because the model gives a first-order policy gradient. We ask how much of that gradient holds in the simulator. On a tracker for the Unitree G1, the $…
 - 命中关键词：world model, policy
 
 - [ ] 已读
 
-### 127. `7.43` Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers
+### 136. `7.43` Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers
 
-- 控制 · arxiv_ro · 16.6 天前
+- 控制 · arxiv_ro · 16.8 天前
 - [arXiv](https://arxiv.org/abs/2611.27338) · [PDF](https://arxiv.org/pdf/2611.27338v1)
 - Given a pretrained general latent-conditioned whole-body humanoid controller, say a behavioral foundation model (BFM), how can we elicit complex and contact-rich out-of-distribution behaviors? Raw joint-action exploration enables direct, task-specific adjustme…
 - 命中关键词：dexterous, policy
 
 - [ ] 已读
 
-### 128. `7.40` StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
+### 137. `7.39` StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
 
-- 感知 · arxiv_ro · 3.3 天前
+- 感知 · arxiv_ro · 3.5 天前
 - [arXiv](https://arxiv.org/abs/2612.06111) · [PDF](https://arxiv.org/pdf/2612.06111v1)
 - Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. …
 - 命中关键词：imitation, policy
 
 - [ ] 已读
 
-### 129. `7.38` World Action Models Are Strong Semi-Supervised Imitation Learners
+### 138. `7.37` World Action Models Are Strong Semi-Supervised Imitation Learners
 
-- 通用 · arxiv_ro · 5.3 天前
+- 通用 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02020) · [PDF](https://arxiv.org/pdf/2612.02020v1)
 - World action models (WAMs) jointly predict future video and robot actions, but post-training them relies on costly teleoperated actions for every demonstration. Semi-supervised imitation learning (SSIL) instead learns from a small set of video-action demonstra…
 - 命中关键词：imitation, policy
 
 - [ ] 已读
 
-### 130. `7.33` PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching
+### 139. `7.33` PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching
 
-- 感知 · arxiv_ro · 9.3 天前
+- 感知 · arxiv_ro · 9.5 天前
 - [arXiv](https://arxiv.org/abs/2611.37622) · [PDF](https://arxiv.org/pdf/2611.37622v1)
 - Adversarial imitation learning enables agents to acquire skills from expert demonstrations, but early discriminator saturation can leave policies with uninformative rewards. We introduce Parallel-Policy Distribution Matching (PDM), a multi-task reinforcement l…
 - 命中关键词：imitation, policy
 
 - [ ] 已读
 
-### 131. `7.31` Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation
+### 140. `7.31` Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation
 
-- 控制 · arxiv_ro · 11.6 天前
+- 控制 · arxiv_ro · 11.8 天前
 - [arXiv](https://arxiv.org/abs/2611.34014) · [PDF](https://arxiv.org/pdf/2611.34014v1)
 - Retrieve-and-correct policies typically refine the nearest retrieved demonstration chunk, the readout that works best when executed directly. We study what a demonstration memory should supply to the corrector instead and find that a smooth, softmax-weighted r…
 - 命中关键词：imitation, policy
 
 - [ ] 已读
 
-### 132. `7.30` Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies
+### 141. `7.30` Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies
 
-- 感知 · arxiv_cv · 12.2 天前
+- 感知 · arxiv_cv · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.33010) · [PDF](https://arxiv.org/pdf/2611.33010v1)
 - Can a simple mirror expose the limitations of today's robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliably manipulate physical objects in scenes containing their ref…
 - 命中关键词：embodied, manipulation, policy
 
 - [ ] 已读
 
-### 133. `7.25` LEAP: Lean as Policy for Verifiable Robot Control
+### 142. `7.25` LEAP: Lean as Policy for Verifiable Robot Control
 
-- 控制 · hf_papers · 11.0 天前
+- 控制 · hf_papers · 11.2 天前
 - [arXiv](https://arxiv.org/abs/2611.36564) · [PDF](https://arxiv.org/pdf/2611.36564) · [代码](https://github.com/WeichenFan/LEAP) · [主页](https://lean-as-policy.github.io/)
 - A language-model agent writes feasible action sets in Lean 4, enabling selection and verification of robot actions before execution, validated on manipulation benchmarks.
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 134. `7.23` Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation
+### 143. `7.23` Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation
 
-- 控制 · hf_papers · 13.0 天前
+- 控制 · hf_papers · 13.2 天前
 - [arXiv](https://arxiv.org/abs/2611.32238) · [PDF](https://arxiv.org/pdf/2611.32238) · [主页](https://kaipengfang.github.io/bapl-agentic-manip/)
 - A method that explicitly shapes and expands the handoff boundary of visuomotor policies improves coordination between multimodal agents and robot policies, yielding higher success and lower cost.
 - 命中关键词：manipulation, policy
 
 - [ ] 已读
 
-### 135. `7.19` FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
+### 144. `7.19` FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
 
-- 控制 · arxiv_ro · 6.3 天前
+- 控制 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41600) · [PDF](https://arxiv.org/pdf/2611.41600v1)
 - Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits. Diffusion p…
 - 命中关键词：policy, mujoco
 
 - [ ] 已读
 
-### 136. `7.13` RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation
+### 145. `7.12` RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation
 
-- 感知 · arxiv_cv · 12.2 天前
+- 感知 · arxiv_cv · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.33013) · [PDF](https://arxiv.org/pdf/2611.33013v1)
 - Scaling embodied simulation requires diverse objects with executable physical representations. We present RFW-W, a physical asset universe connecting rigid, articulated, and deformable asset sources to task-conditioned scene composition. Its reported inventori…
 - 命中关键词：embodied, calibration
 
 - [ ] 已读
 
-### 137. `7.06` Blue0w/VLA-Step-by-Step
+### 146. `7.05` Blue0w/VLA-Step-by-Step
 
-- 感知 · github · 3.3 天前
+- 感知 · github · 3.5 天前
 - [原文](https://github.com/Blue0w/VLA-Step-by-Step)
 - 🤖 从零手搭自己的 VLA（视觉-语言-动作）模型！面向非 AI 专业人士的具身智能动手教程：图解原理 + 模块化 PyTorch 代码 + 免费 Colab CPU 实验，最终在 LIBERO 仿真中完成红杯语言条件抓取与闭环评估。| Build your own Vision-Language-Action (VLA) model from scratch! Beginner-friendly embodied AI tutorial with visual intuition, modular PyTorch…
 - 命中关键词：vla, embodied
@@ -1249,7 +1330,7 @@
 
 ### 1. `6.97` Peeled Depth as a Unified Action Interface for Dexterous World Models
 
-- 感知 · arxiv_cv · 10.2 天前
+- 感知 · arxiv_cv · 10.4 天前
 - [arXiv](https://arxiv.org/abs/2611.36535) · [PDF](https://arxiv.org/pdf/2611.36535v1)
 - Emerging dexterous world models predict how a scene evolves under hand-object interaction, but are driven by hand trajectories alone. Hand trajectories offer fine-grained control, but the natural command is often what should happen to the object. We present HO…
 - 命中关键词：dexterous, world model
@@ -1258,16 +1339,16 @@
 
 ### 2. `6.96` FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation
 
-- 控制 · arxiv_cv · 11.2 天前
+- 控制 · arxiv_cv · 11.4 天前
 - [arXiv](https://arxiv.org/abs/2611.34884) · [PDF](https://arxiv.org/pdf/2611.34884v1)
 - Dexterity is, at its core, finger-level control, yet existing dexterous manipulation and human-object interaction (HOI) generation methods rarely let one specify how an interaction is performed: five-fingered hands are often reduced to grippers, or finger usag…
 - 命中关键词：manipulation, dexterous
 
 - [ ] 已读
 
-### 3. `6.89` Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models
+### 3. `6.88` Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models
 
-- 感知 · hf_papers · 10.0 天前
+- 感知 · hf_papers · 10.2 天前
 - [arXiv](https://arxiv.org/abs/2611.37247) · [PDF](https://arxiv.org/pdf/2611.37247) · [代码](https://github.com/Songyao-Jin/less-fusion-same-action) · [主页](https://songyao-jin.github.io/less-fusion-same-action/)
 - Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of exp…
 - 命中关键词：manipulation, policy
@@ -1276,7 +1357,7 @@
 
 ### 4. `6.68` ianhequn/agent-home-robot-hub
 
-- 通用 · github · 7.6 天前
+- 通用 · github · 7.8 天前
 - [原文](https://github.com/ianhequn/agent-home-robot-hub)
 - Embodied Feedback Harness v0.1 and sensor-onboarding Skill for a ROS 2 embodied home robot project
 - 命中关键词：embodied, ros
@@ -1286,7 +1367,7 @@
 
 ### 5. `6.51` Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection
 
-- 感知 · arxiv_ro · 4.3 天前
+- 感知 · arxiv_ro · 4.5 天前
 - [arXiv](https://arxiv.org/abs/2612.04024) · [PDF](https://arxiv.org/pdf/2612.04024v1)
 - Language-guided robotic inspection requires identifying a specific physical target before navigation, yet limited-field-of-view sensing may require exploratory robot motion. A single equirectangular projection (ERP) panorama provides omnidirectional coverage, …
 - 命中关键词：embodied
@@ -1295,7 +1376,7 @@
 
 ### 6. `6.51` Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU
 
-- 控制 · arxiv_ro · 4.4 天前
+- 控制 · arxiv_ro · 4.6 天前
 - [arXiv](https://arxiv.org/abs/2612.03963) · [PDF](https://arxiv.org/pdf/2612.03963v1)
 - Robot fleets that share an edge GPU must coordinate observation uploads with batched inference and buffered action execution. GPU batching can align the depletion times of robot action buffers, causing the next observations to be uploaded together. On a shared…
 - 命中关键词：vla
@@ -1304,7 +1385,7 @@
 
 ### 7. `6.51` Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation
 
-- 感知 · arxiv_ro · 4.4 天前
+- 感知 · arxiv_ro · 4.6 天前
 - [arXiv](https://arxiv.org/abs/2612.03961) · [PDF](https://arxiv.org/pdf/2612.03961v1)
 - Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time. This paper provides controlled evidence that denoising-time assignment can be consequential in VLA action generation. We mix two fu…
 - 命中关键词：vla
@@ -1313,7 +1394,7 @@
 
 ### 8. `6.50` Robot to Elicit Resilience Reflection for Individuals Living with Cognitive Decline
 
-- 控制 · arxiv_ro · 5.3 天前
+- 控制 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02262) · [PDF](https://arxiv.org/pdf/2612.02262v1)
 - A diagnosis of cognitive impairment can challenge one's identity, relationships, and engagement in meaningful activities, underscoring the importance of supporting resilience, the capacity to adapt to adversity while sustaining a meaningful and valued way of l…
 - 命中关键词：embodied
@@ -1322,673 +1403,709 @@
 
 ### 9. `6.50` Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches
 
-- 感知 · arxiv_ro · 5.4 天前
+- 感知 · arxiv_ro · 5.6 天前
 - [arXiv](https://arxiv.org/abs/2612.01746) · [PDF](https://arxiv.org/pdf/2612.01746v1)
 - Large language models (LLMs) have given rise to digital agents that plan, call tools and reflect on their own outputs. A growing number of robot frameworks transfer this pattern to long-horizon physical tasks, using a foundation model that repeatedly decides w…
 - 命中关键词：vla
 
 - [ ] 已读
 
-### 10. `6.46` Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+### 10. `6.46` STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning
 
-- 通用 · arxiv_ro · 9.2 天前
+- 感知 · arxiv_ro · 2.8 天前
+- [arXiv](https://arxiv.org/abs/2612.07222) · [PDF](https://arxiv.org/pdf/2612.07222v1)
+- Scaling robot learning requires diverse demonstrations with reliable action supervision, yet teleoperation remains costly. Egocentric videos offer a scalable source of experience, but their use requires accurate hand-motion annotations. Monocular recovery is a…
+- 命中关键词：manipulation
+
+- [ ] 已读
+
+### 11. `6.46` Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+
+- 通用 · arxiv_ro · 9.4 天前
 - [arXiv](https://arxiv.org/abs/2611.37955) · [PDF](https://arxiv.org/pdf/2611.37955v1)
 - A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the …
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 11. `6.44` What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models
+### 12. `6.44` Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation
 
-- 感知 · arxiv_ro · 10.7 天前
+- 控制 · arxiv_ro · 2.8 天前
+- [arXiv](https://arxiv.org/abs/2612.07122) · [PDF](https://arxiv.org/pdf/2612.07122v1)
+- Objects with identical appearances can exhibit different contact dynamics due to hidden mass distributions and friction, making precise manipulation difficult from static RGB observations alone. We propose Active-Probing System Identification (AP-SysID), a mod…
+- 命中关键词：manipulation
+
+- [ ] 已读
+
+### 13. `6.44` What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models
+
+- 感知 · arxiv_ro · 10.9 天前
 - [arXiv](https://arxiv.org/abs/2611.35605) · [PDF](https://arxiv.org/pdf/2611.35605v1)
 - Transfer learning allows robots to reuse experience when target-specific data are expensive. This survey organizes a curated corpus of 232 works through November 2026 along two axes: five source-to-target gaps (simulation to reality, task to task, embodiment t…
 - 命中关键词：vla
 
 - [ ] 已读
 
-### 12. `6.44` How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?
+### 14. `6.43` How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?
 
-- 感知 · arxiv_ro · 11.3 天前
+- 感知 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34745) · [PDF](https://arxiv.org/pdf/2611.34745v1)
 - Embodied QA needs memory, but answer accuracy mixes retained evidence, reading errors and question priors. For a simulated multi-room scene-graph pipeline we define answerability: the fraction of questions a fixed rule-based reader answers correctly from the g…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 13. `6.43` Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform
+### 15. `6.43` Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform
 
-- 感知 · arxiv_ro · 11.8 天前
+- 感知 · arxiv_ro · 12.0 天前
 - [arXiv](https://arxiv.org/abs/2611.33772) · [PDF](https://arxiv.org/pdf/2611.33772v1)
 - Embodied foundation models are increasingly deployed by selection: a practitioner picks a public checkpoint by benchmark rank and fine-tunes it on local data. The platform is fixed before the model is chosen, with little or no local data. We ask what such a ch…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 14. `6.43` EmbodiSafety: Benchmarking Risk Understanding and Response in Embodied AI
+### 16. `6.42` EmbodiSafety: Benchmarking Risk Understanding and Response in Embodied AI
 
-- 感知 · arxiv_ro · 12.2 天前
+- 感知 · arxiv_ro · 12.4 天前
 - [arXiv](https://arxiv.org/abs/2611.33054) · [PDF](https://arxiv.org/pdf/2611.33054v1)
 - Progress in embodied foundation models is largely measured by task success, while the physical safety of their decisions remains underexamined. Safety evaluations centered on rule following and binary judgments do not adequately assess whether embodied models …
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 15. `6.42` Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following
+### 17. `6.42` Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following
 
-- 感知 · arxiv_ro · 12.4 天前
+- 感知 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32579) · [PDF](https://arxiv.org/pdf/2611.32579v1)
 - Socially-aware robot person following (RPF) requires a mobile robot to follow a designated person in dynamic human environments while maintaining target identity, avoiding obstacles and pedestrians, and preserving socially comfortable formations. Existing benc…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 16. `6.42` SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control
+### 18. `6.41` SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.30957) · [PDF](https://arxiv.org/pdf/2611.30957v1)
 - Frontier vision-language models (VLMs) are increasingly used as high-level robot controllers, yet their safety is evaluated almost entirely in text. We introduce SayDo, a benchmark that assesses the propensity of frontier models to cause harm in embodied conte…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 17. `6.38` EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection
+### 19. `6.38` EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection
 
-- 通用 · arxiv_ro · 16.3 天前
+- 通用 · arxiv_ro · 16.5 天前
 - [arXiv](https://arxiv.org/abs/2611.27797) · [PDF](https://arxiv.org/pdf/2611.27797v1)
 - Long-horizon embodied tasks require agents to ground instructions in changing observations, coordinate heterogeneous tools, and recover from failures that can propagate through downstream operations. Although existing LLM-based agents retain experience and ref…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 18. `6.35` Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+### 20. `6.34` Fast-RUA: Post-Training a Real-Time Robot-Use Agent
 
-- 感知 · arxiv_ro · 3.3 天前
+- 感知 · arxiv_ro · 3.5 天前
 - [arXiv](https://arxiv.org/abs/2612.06021) · [PDF](https://arxiv.org/pdf/2612.06021v1)
 - Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency can stretch the completi…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 19. `6.35` Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment
+### 21. `6.34` Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment
 
-- 控制 · arxiv_ro · 3.4 天前
+- 控制 · arxiv_ro · 3.6 天前
 - [arXiv](https://arxiv.org/abs/2612.05844) · [PDF](https://arxiv.org/pdf/2612.05844v1)
 - Online reinforcement learning (RL) enables robots to continuously improve through real-world interaction, yet achieving high success rates in contact-rich manipulation remains challenging due to sparse binary rewards. Conventional reward-shaping methods rely o…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 20. `6.35` ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
+### 22. `6.34` ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
 
-- 感知 · arxiv_ro · 3.4 天前
+- 感知 · arxiv_ro · 3.6 天前
 - [arXiv](https://arxiv.org/abs/2612.05833) · [PDF](https://arxiv.org/pdf/2612.05833v1)
 - A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every …
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 21. `6.33` Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$
+### 23. `6.33` Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$
 
-- 感知 · arxiv_ro · 4.5 天前
+- 感知 · arxiv_ro · 4.7 天前
 - [arXiv](https://arxiv.org/abs/2612.03699) · [PDF](https://arxiv.org/pdf/2612.03699v1)
 - In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state. A …
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 22. `6.33` UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing
+### 24. `6.32` UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing
 
-- 感知 · arxiv_ro · 5.3 天前
+- 感知 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02100) · [PDF](https://arxiv.org/pdf/2612.02100v1)
 - Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites. We introduce UnloadBench, to our knowledge the first benchmark in which complete systems for these …
 - 命中关键词：world model
 
 - [ ] 已读
 
-### 23. `6.32` Morphological Symmetries of Deformable Objects: Theory, Taxonomy, and Applications to Robot Manipulation
+### 25. `6.31` Morphological Symmetries of Deformable Objects: Theory, Taxonomy, and Applications to Robot Manipulation
 
-- 控制 · arxiv_ro · 6.3 天前
+- 控制 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41530) · [PDF](https://arxiv.org/pdf/2611.41530v1)
 - Robotic manipulation of deformable objects increasingly relies on learned dynamics models and policies, whose data efficiency and generalization improve markedly by embedding known physical structure as inductive bias. This paper studies morphological symmetri…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 24. `6.32` RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation
+### 26. `6.31` RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation
 
-- 感知 · arxiv_ro · 6.3 天前
+- 感知 · arxiv_ro · 6.5 天前
 - [arXiv](https://arxiv.org/abs/2611.41507) · [PDF](https://arxiv.org/pdf/2611.41507v1)
 - Despite considerable advances in robotics and foundation models, there is still limited understanding of what data, representations, and architectures are necessary for general-purpose humanoid intelligence. Addressing this challenge requires studying humanoid…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 25. `6.30` Synchro: Learning a Unified Video World Model with View-Time Autoregression
+### 27. `6.29` Synchro: Learning a Unified Video World Model with View-Time Autoregression
 
-- 控制 · hf_papers · 5.0 天前
+- 控制 · hf_papers · 5.2 天前
 - [arXiv](https://arxiv.org/abs/2612.04228) · [PDF](https://arxiv.org/pdf/2612.04228) · [主页](https://synchro-world-model.github.io/)
 - Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregre…
 - 命中关键词：world model
 
 - [ ] 已读
 
-### 26. `6.27` EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
+### 28. `6.27` EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
 
-- 控制 · arxiv_ro · 10.5 天前
+- 控制 · arxiv_ro · 10.7 天前
 - [arXiv](https://arxiv.org/abs/2611.35934) · [PDF](https://arxiv.org/pdf/2611.35934v1)
 - General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly. Egocentric human videos offer a scalable alternative, but converting them into robot demonstrations remains challenging due to the observ…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 27. `6.27` Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot
+### 29. `6.27` Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot
 
-- 感知 · arxiv_ro · 10.6 天前
+- 感知 · arxiv_ro · 10.8 天前
 - [arXiv](https://arxiv.org/abs/2611.35826) · [PDF](https://arxiv.org/pdf/2611.35826v1)
 - Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the joint configuration in which it was measured. In this paper, we p…
 - 命中关键词：calibration
 
 - [ ] 已读
 
-### 28. `6.27` AngularFM: Flow Matching on Joint Circles for Robot Manipulation
+### 30. `6.27` AngularFM: Flow Matching on Joint Circles for Robot Manipulation
 
-- 控制 · arxiv_ro · 10.6 天前
+- 控制 · arxiv_ro · 10.8 天前
 - [arXiv](https://arxiv.org/abs/2611.35721) · [PDF](https://arxiv.org/pdf/2611.35721v1)
 - Many robot policies, including vision-language-action models and world action models, generate actions using diffusion or flow matching. For a fixed robot, generating joint-position targets avoids inverse kinematics. Revolute-joint angles can be represented on…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 29. `6.26` $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation
+### 31. `6.26` $μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation
 
-- 控制 · arxiv_ro · 11.3 天前
+- 控制 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34597) · [PDF](https://arxiv.org/pdf/2611.34597v1)
 - We present $μ$MPC, a fast model predictive control (MPC) framework that reduces online computation using learned Koopman-linearized dynamics. By precomputing finite-horizon control-to-output maps, $μ$MPC eliminates lifted-state trajectories, yielding an action…
 - 命中关键词：world model
 
 - [ ] 已读
 
-### 30. `6.26` Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics
+### 32. `6.26` Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics
 
-- 控制 · arxiv_ro · 11.4 天前
+- 控制 · arxiv_ro · 11.6 天前
 - [arXiv](https://arxiv.org/abs/2611.34302) · [PDF](https://arxiv.org/pdf/2611.34302v1)
 - Human videos are abundant and cheap to obtain, whereas robot trajectories remain scarce and costly, making zero-shot skill transfer from a single human demonstration an appealing route to scalable robot learning. Existing methods, however, either retarget huma…
 - 命中关键词：world model
 
 - [ ] 已读
 
-### 31. `6.26` Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies
+### 33. `6.26` Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies
 
-- 控制 · arxiv_ro · 11.5 天前
+- 控制 · arxiv_ro · 11.7 天前
 - [arXiv](https://arxiv.org/abs/2611.34148) · [PDF](https://arxiv.org/pdf/2611.34148v1)
 - Flow matching robot policies generate action chunks by integrating a learned velocity field at inference. However, under a fixed budget of neural function evaluations (NFEs), the integration result depends on the sampling schedule. This motivates optimizing th…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 32. `6.26` X-World: Transferring Video Priors to Cross-Embodiment Robot Control
+### 34. `6.25` X-World: Transferring Video Priors to Cross-Embodiment Robot Control
 
-- 控制 · arxiv_ro · 11.7 天前
+- 控制 · arxiv_ro · 11.9 天前
 - [arXiv](https://arxiv.org/abs/2611.33914) · [PDF](https://arxiv.org/pdf/2611.33914v1)
 - Language-instructed manipulation requires robust closedloop policies, yet action-labeled robot trajectories are costly and limited in coverage. Human and robot videos provide complementary spatiotemporal priors for crossembodiment control. We propose X-World, …
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 33. `6.26` DuoWM:Integrating Dual 6-DoF Visual Flows into Action-Conditioned Drone World Model
+### 35. `6.25` DuoWM:Integrating Dual 6-DoF Visual Flows into Action-Conditioned Drone World Model
 
-- 感知 · arxiv_ro · 11.8 天前
+- 感知 · arxiv_ro · 12.0 天前
 - [arXiv](https://arxiv.org/abs/2611.33779) · [PDF](https://arxiv.org/pdf/2611.33779v1)
 - Action-conditioned video world models generate future observations from an initial frame and a camera trajectory, but often fail to align camera commands with visual dynamics or represent full 6-DoF scene transformations. We present DuoWM, a first-person drone…
 - 命中关键词：world model
 
 - [ ] 已读
 
-### 34. `6.25` MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation
+### 36. `6.25` MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation
 
-- 控制 · arxiv_ro · 12.3 天前
+- 控制 · arxiv_ro · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.32803) · [PDF](https://arxiv.org/pdf/2611.32803v1)
 - Recent advances in multi-robot manipulation have shown how robots can collaborate to accomplish complex tasks. However, successful coordination does not reveal which robots are actually needed. The same task may require different teams as robot capabilities ch…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 35. `6.25` DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation
+### 37. `6.25` DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation
 
-- 控制 · arxiv_ro · 12.4 天前
+- 控制 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32683) · [PDF](https://arxiv.org/pdf/2611.32683v1)
 - Robot teams can split workloads or combine complementary bodies, but only if each robot leaves the shared world in a state its teammate can use. Existing multi-robot benchmarks emphasize task allocation and skill sequencing, rarely testing whether the resultin…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 36. `6.25` A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation
+### 38. `6.25` A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation
 
-- 感知 · hf_papers · 15.0 天前
+- 感知 · hf_papers · 15.2 天前
 - [arXiv](https://arxiv.org/abs/2611.29338) · [PDF](https://arxiv.org/pdf/2611.29338)
 - nanoAstra combines semantic action modeling with capability-preserving supervised fine-tuning to train vision-language models for generalizable robot manipulation, achieving strong zero-shot success and faster streaming execution.
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 37. `6.24` Completing analytical conversion scheme among DH, Hayati, CPC and POE models for manipulator calibration
+### 39. `6.24` Completing analytical conversion scheme among DH, Hayati, CPC and POE models for manipulator calibration
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.31054) · [PDF](https://arxiv.org/pdf/2611.31054v1)
 - Building on Mooring's decomposition of the calibration procedure into four stages - modeling, measurement, identification, and correction - this paper investigates the role of analytical kinematic model conversion algorithms within the calibration framework an…
 - 命中关键词：calibration
 
 - [ ] 已读
 
-### 38. `6.24` EgoDepth-Bench: Benchmarking Metric Depth for Egocentric Manipulation
+### 40. `6.24` EgoDepth-Bench: Benchmarking Metric Depth for Egocentric Manipulation
 
-- 感知 · arxiv_ro · 13.4 天前
+- 感知 · arxiv_ro · 13.6 天前
 - [arXiv](https://arxiv.org/abs/2611.30734) · [PDF](https://arxiv.org/pdf/2611.30734v1)
 - We introduce EgoDepth-Bench, comprising 941,233 synchronized samples collected across 37 distinct physical environments. Each sample combines six calibrated RGB views with metric depth in the native fisheye view, reconstructed from five active-infrared stereo …
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 39. `6.24` LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts
+### 41. `6.24` LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts
 
-- 控制 · arxiv_ro · 13.4 天前
+- 控制 · arxiv_ro · 13.6 天前
 - [arXiv](https://arxiv.org/abs/2611.30667) · [PDF](https://arxiv.org/pdf/2611.30667v1)
 - General-purpose manipulation robots must acquire new skills over time without forgetting prior ones or retraining from scratch. We present a continual learning framework that represents each skill as a dedicated expert sub- network in a Progressive Neural Netw…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 40. `6.20` HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation
+### 42. `6.20` HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation
 
-- 控制 · arxiv_ro · 16.6 天前
+- 控制 · arxiv_ro · 16.8 天前
 - [arXiv](https://arxiv.org/abs/2611.27282) · [PDF](https://arxiv.org/pdf/2611.27282v1)
 - While existing methods for reconstructing deformable object manipulation have made impressive progress, they typically represent a thin object with a single particle set that must serve two purposes at once: modeling bending, and resolving contact with the rob…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 41. `6.14` RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation
+### 43. `6.14` RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation
 
-- 感知 · hf_papers · 13.0 天前
+- 感知 · hf_papers · 13.2 天前
 - [arXiv](https://arxiv.org/abs/2611.32016) · [PDF](https://arxiv.org/pdf/2611.32016) · [代码](https://github.com/aim-uofa/RoboHarness-RL) · [主页](https://aim-uofa.github.io/RoboHarness-RL/)
 - RoboHarness-RL improves compact open-weight vision-language models for robot manipulation through agentic reinforcement learning with tool calls and hierarchical memory, raising success rates on manipulation benchmarks.
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 42. `6.08` Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation
+### 44. `6.09` Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
 
-- 控制 · arxiv_ro · 12.3 天前
+- 感知 · arxiv_ro · 2.8 天前
+- [arXiv](https://arxiv.org/abs/2612.07133) · [PDF](https://arxiv.org/pdf/2612.07133v1)
+- Humanoid parkour requires coordinated whole-body motion and precise physical interaction with obstacles. Existing motion-tracking approaches can reproduce complex parkour skills, but rely on paired motion-obstacle references whose limited coverage restricts ad…
+- 命中关键词：policy
+
+- [ ] 已读
+
+### 45. `6.07` Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation
+
+- 控制 · arxiv_ro · 12.5 天前
 - [arXiv](https://arxiv.org/abs/2611.32937) · [PDF](https://arxiv.org/pdf/2611.32937v1)
 - In vision-based teleoperation of robotic hands, the operator receives no haptic feedback and therefore struggles to regulate the grasp force, while adding tactile sensors to the fingers increases wiring, cost and integration complexity. Compliant hands offer a…
 - 命中关键词：grasp
 
 - [ ] 已读
 
-### 43. `6.06` Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners
+### 46. `6.06` Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners
 
-- 感知 · arxiv_ro · 13.3 天前
+- 感知 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.30889) · [PDF](https://arxiv.org/pdf/2611.30889v1)
 - Can foundation models pretrained for generic numerical prediction serve as in-context robot learners? We investigate this question through tabular foundation models (TFMs), which are pretrained to infer input-output relationships from labeled examples in conte…
 - 命中关键词：imitation
 
 - [ ] 已读
 
-### 44. `6.03` S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals
+### 47. `6.03` S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals
 
-- 控制 · arxiv_ro · 16.4 天前
+- 控制 · arxiv_ro · 16.6 天前
 - [arXiv](https://arxiv.org/abs/2611.27552) · [PDF](https://arxiv.org/pdf/2611.27552v1)
 - General-purpose whole-body trackers can execute diverse humanoid motions, but they require dense reference trajectories. However, tasks usually specify only where, in which posture, and when the robot should arrive, leaving the motion in between to a separate …
 - 命中关键词：imitation
 
 - [ ] 已读
 
-### 45. `6.03` Innata-0: A Native Embodied World System with Model-Agent Co-Design
+### 48. `6.03` Innata-0: A Native Embodied World System with Model-Agent Co-Design
 
-- 通用 · hf_papers · 14.0 天前
+- 通用 · hf_papers · 14.2 天前
 - [arXiv](https://arxiv.org/abs/2611.30254) · [PDF](https://arxiv.org/pdf/2611.30254) · [主页](https://baai-eai.github.io/innata-0/)
 - Innata-0 is a native embodied world system that co-designs a world-action model and an agent to enable reliable long-horizon physical behaviors through integrated understanding, prediction, action generation, memory, verification, and recovery.
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 46. `6.00` Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes
+### 49. `6.00` Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes
 
-- 感知 · arxiv_ro · 3.2 天前
+- 感知 · arxiv_ro · 3.4 天前
 - [arXiv](https://arxiv.org/abs/2612.06255) · [PDF](https://arxiv.org/pdf/2612.06255v1)
 - Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies throug…
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 47. `5.99` Praxis-1: From Video Pretraining to Robot Control
+### 50. `5.99` Praxis-1: From Video Pretraining to Robot Control
 
-- 控制 · arxiv_ro · 4.2 天前
+- 控制 · arxiv_ro · 4.4 天前
 - [arXiv](https://arxiv.org/abs/2612.04352) · [PDF](https://arxiv.org/pdf/2612.04352v1)
 - Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model im…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 48. `5.99` DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale
+### 51. `5.98` DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale
 
-- 控制 · arxiv_ro · 4.3 天前
+- 控制 · arxiv_ro · 4.5 天前
 - [arXiv](https://arxiv.org/abs/2612.04162) · [PDF](https://arxiv.org/pdf/2612.04162v1)
 - Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run simulation, data storage, and policy optimization as one tightly couple…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 49. `5.99` Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
+### 52. `5.98` Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
 
-- 控制 · arxiv_ro · 4.4 天前
+- 控制 · arxiv_ro · 4.6 天前
 - [arXiv](https://arxiv.org/abs/2612.03794) · [PDF](https://arxiv.org/pdf/2612.03794v1)
 - Humanoid badminton requires more than accurate interception of an incoming shuttle: the humanoid must execute diverse stroke skills from varying interception areas, reposition over a large workspace, and control where the return lands. To address these challen…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 50. `5.98` What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid
+### 53. `5.98` What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid
 
-- 控制 · arxiv_ro · 4.5 天前
+- 控制 · arxiv_ro · 4.7 天前
 - [arXiv](https://arxiv.org/abs/2612.03747) · [PDF](https://arxiv.org/pdf/2612.03747v1)
 - Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 51. `5.97` Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
+### 54. `5.97` Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
 
-- 感知 · arxiv_ro · 5.3 天前
+- 感知 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02168) · [PDF](https://arxiv.org/pdf/2612.02168v1)
 - This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion over structured terrains, such as regular staircases and continuous slopes, without relying on exteroceptive sensors. Existing proprioceptive locomotion methods leverage observation…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 52. `5.97` RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents
+### 55. `5.97` RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents
 
-- 通用 · arxiv_ro · 5.3 天前
+- 通用 · arxiv_ro · 5.5 天前
 - [arXiv](https://arxiv.org/abs/2612.02012) · [PDF](https://arxiv.org/pdf/2612.02012v1)
 - Evaluating robot-use agents on long-horizon tasks requires diverse physical environments with verifiable solutions and outcomes. We introduce RoboEscape, a framework for generating verifiable escape rooms for robot-use agents. To escape, an agent must explore …
 - 命中关键词：isaac
 
 - [ ] 已读
 
-### 53. `5.97` TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields
+### 56. `5.97` TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields
 
-- 通用 · arxiv_ro · 5.4 天前
+- 通用 · arxiv_ro · 5.6 天前
 - [arXiv](https://arxiv.org/abs/2612.01924) · [PDF](https://arxiv.org/pdf/2612.01924v1)
 - As a human needs collaboration to complete challenging tasks, a humanoid also needs collaboration to expand its individual capabilities. Despite its importance, such collaboration remains underexplored in challenging environments. Existing methods focus on coo…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 54. `5.97` Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion
+### 57. `5.97` Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion
 
-- 控制 · arxiv_ro · 5.4 天前
+- 控制 · arxiv_ro · 5.6 天前
 - [arXiv](https://arxiv.org/abs/2612.01882) · [PDF](https://arxiv.org/pdf/2612.01882v1)
 - Moving a simulation-trained quadruped policy onto a low-cost robot exposes timing and estimation mismatches all along the command-to-foot chain. On the Hiwonder ROSpug, an STM32 co-processor serves only one servo read per request (about 20~ms each, 240~ms for …
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 55. `5.97` Metrically Biased, Visually Consistent: The Error Structure of Depth-Lifted Dynamic Points in Monocular-Inertial SLAM
+### 58. `5.97` Metrically Biased, Visually Consistent: The Error Structure of Depth-Lifted Dynamic Points in Monocular-Inertial SLAM
 
-- 感知 · arxiv_ro · 5.4 天前
+- 感知 · arxiv_ro · 5.6 天前
 - [arXiv](https://arxiv.org/abs/2612.01853) · [PDF](https://arxiv.org/pdf/2612.01853v1)
 - Monocular-inertial SLAM cannot triangulate independently moving points without additional motion or metric constraints, so dynamic points lifted into 3D must obtain their depth from another source. We study the error introduced when learned metric monocular de…
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 56. `5.95` MomentMem: Memorizing Key Moments for Robot Manipulation
+### 59. `5.97` ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment
 
-- 感知 · hf_papers · 18.0 天前
+- 感知 · hf_papers · 9.2 天前
+- [arXiv](https://arxiv.org/abs/2611.38651) · [PDF](https://arxiv.org/pdf/2611.38651) · [主页](https://exechmr.pages.dev/live)
+- Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulat…
+- 命中关键词：imitation
+
+- [ ] 已读
+
+### 60. `5.95` MomentMem: Memorizing Key Moments for Robot Manipulation
+
+- 感知 · hf_papers · 18.2 天前
 - [arXiv](https://arxiv.org/abs/2611.26745) · [PDF](https://arxiv.org/pdf/2611.26745) · [代码](https://github.com/PKU-VaLuE-Lab/MomentMem) · [主页](https://pku-value-lab.github.io/MomentMem/)
 - A hierarchical memory system using a vision-language model to select keyframes and an executor to act on them improves long-horizon robotic manipulation by retaining sparse visual details.
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 57. `5.93` Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning
+### 61. `5.93` Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning
 
-- 通用 · arxiv_ro · 9.2 天前
+- 通用 · arxiv_ro · 9.4 天前
 - [arXiv](https://arxiv.org/abs/2611.37831) · [PDF](https://arxiv.org/pdf/2611.37831v1)
 - Rolling and maneuvering patients is a critical task required in healthcare and in field medicine. While robots have demonstrated an ability to roll human-shaped objects, there has not yet been a work to define safe policies for realistic interactions. In this …
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 58. `5.93` Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+### 62. `5.93` Structuring Robotic Harnesses Through Adversarial and Collaborative Play
 
-- 感知 · arxiv_ro · 9.3 天前
+- 感知 · arxiv_ro · 9.5 天前
 - [arXiv](https://arxiv.org/abs/2611.37676) · [PDF](https://arxiv.org/pdf/2611.37676v1)
 - Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 59. `5.93` Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM
+### 63. `5.93` Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM
 
-- 感知 · arxiv_ro · 9.4 天前
+- 感知 · arxiv_ro · 9.6 天前
 - [arXiv](https://arxiv.org/abs/2611.37444) · [PDF](https://arxiv.org/pdf/2611.37444v1)
 - Redundant keyframes can increase storage consumption and optimization overhead in Gaussian Splatting SLAM. Existing insertion strategies often rely on temporal sampling or individual motion-based criteria, which may not explicitly account for the geometric rel…
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 60. `5.93` Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G
+### 64. `5.93` Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G
 
-- 感知 · arxiv_ro · 9.5 天前
+- 感知 · arxiv_ro · 9.7 天前
 - [arXiv](https://arxiv.org/abs/2611.37337) · [PDF](https://arxiv.org/pdf/2611.37337v1)
 - Robots need vision-language models (VLMs) to describe and evaluate their surroundings. However, VLM inference on embedded devices is slow and energy-intensive, which motivates offloading to private 5G multi-access edge computing (MEC) servers and micro data ce…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 61. `5.92` COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking
+### 65. `5.92` COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking
 
-- 感知 · arxiv_ro · 10.6 天前
+- 感知 · arxiv_ro · 10.8 天前
 - [arXiv](https://arxiv.org/abs/2611.35808) · [PDF](https://arxiv.org/pdf/2611.35808v1)
 - Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constr…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 62. `5.91` MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References
+### 66. `5.91` MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References
 
-- 感知 · arxiv_ro · 11.2 天前
+- 感知 · arxiv_ro · 11.4 天前
 - [arXiv](https://arxiv.org/abs/2611.34932) · [PDF](https://arxiv.org/pdf/2611.34932v1)
 - Robots operating in previously mapped spaces must localize accurately despite moving people and rearranged objects. Most localization pipelines match the query against a sparse set of captured reference images retrieved by appearance, which is brittle under sc…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 63. `5.91` DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering
+### 67. `5.91` DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering
 
-- 感知 · arxiv_ro · 11.3 天前
+- 感知 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34671) · [PDF](https://arxiv.org/pdf/2611.34671v1) · [主页](https://robbinw.github.io/DemoFoundry-Web/)
 - Scaling robot learning requires demonstrations that combine realistic visual observations with reliable action supervision. Simulation-based synthesis faces a substantial visual gap relative to real environments, while video-only generation struggles to mainta…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 64. `5.91` Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues
+### 68. `5.91` Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues
 
-- 控制 · arxiv_ro · 11.3 天前
+- 控制 · arxiv_ro · 11.5 天前
 - [arXiv](https://arxiv.org/abs/2611.34670) · [PDF](https://arxiv.org/pdf/2611.34670v1)
 - Autonomous robotic palpation offers repeatable, quantitative estimates of tissue properties for stiff inclusion localization. However, existing methods often rely on prior mesh models or planar surface assumptions that do not generalize to complex human anatom…
 - 命中关键词：point cloud
 
 - [ ] 已读
 
-### 65. `5.91` WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration
+### 69. `5.91` WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration
 
-- 控制 · arxiv_ro · 11.6 天前
+- 控制 · arxiv_ro · 11.8 天前
 - [arXiv](https://arxiv.org/abs/2611.34043) · [PDF](https://arxiv.org/pdf/2611.34043v1)
 - A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a c…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 66. `5.90` Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation
+### 70. `5.90` Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation
 
-- 感知 · arxiv_ro · 12.4 天前
+- 感知 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32718) · [PDF](https://arxiv.org/pdf/2611.32718v1)
 - A small ground robot can carry one camera and a few watts of compute, but the depth foundation models that could turn that camera into a range sensor are vision transformers sized for GPUs. We bring one to a Raspberry Pi 5 with the Hailo-8L, an accelerator tha…
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 67. `5.90` BARE: Body-Aware Reflexive Evasion for Humanoid Robots
+### 71. `5.90` BARE: Body-Aware Reflexive Evasion for Humanoid Robots
 
-- 通用 · arxiv_ro · 12.4 天前
+- 通用 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32642) · [PDF](https://arxiv.org/pdf/2611.32642v1)
 - Dynamic obstacle avoidance is essential for safely deploying humanoid robots in real-world environments, where rapidly approaching objects require immediate evasive responses. Recent advances in reflexive evasion have focused primarily on quadrupeds, which typ…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 68. `5.90` AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System
+### 72. `5.90` AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System
 
-- 感知 · arxiv_ro · 12.4 天前
+- 感知 · arxiv_ro · 12.6 天前
 - [arXiv](https://arxiv.org/abs/2611.32523) · [PDF](https://arxiv.org/pdf/2611.32523v1)
 - Visual-inertial-leg (VIL) state estimation offers cost-effective localization for legged robots, adding only a camera to the onboard IMU and joint encoders. However, learning-based leg odometry is limited by its supervision: networks trained in simulation suff…
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 69. `5.89` Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation
+### 73. `5.89` Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation
 
-- 控制 · arxiv_ro · 13.3 天前
+- 控制 · arxiv_ro · 13.5 天前
 - [arXiv](https://arxiv.org/abs/2611.30997) · [PDF](https://arxiv.org/pdf/2611.30997v1)
 - Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls. However, existing methods either rely on proprietary models accessed through APIs, which incur high costs an…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 70. `5.89` EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
+### 74. `5.89` EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
 
-- 通用 · hf_papers · 5.0 天前
+- 通用 · hf_papers · 5.2 天前
 - [arXiv](https://arxiv.org/abs/2612.03276) · [PDF](https://arxiv.org/pdf/2612.03276)
 - EmbodiEvo uses execution feedback and a compositional experience graph to jointly evolve experiences and their relations, improving success on held-out embodied tasks.
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 71. `5.88` LeadVLA: Learning Follower-Aware Route Execution for Robot Leading
+### 75. `5.88` LeadVLA: Learning Follower-Aware Route Execution for Robot Leading
 
-- 通用 · hf_papers · 14.0 天前
+- 通用 · hf_papers · 14.2 天前
 - [arXiv](https://arxiv.org/abs/2611.30149) · [PDF](https://arxiv.org/pdf/2611.30149)
 - LeadVLA is a structured multimodal policy that separates route execution into explicit path, pace, and residual components, trained and evaluated with generated closed-loop data and a benchmark, achieving the highest success among tested robot policies and tra…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 72. `5.86` BRINA: Bottom-Referenced Inertial Navigation with AKAZE, a Sonar SLAM for Autonomous Marine Vehicles
+### 76. `5.86` BRINA: Bottom-Referenced Inertial Navigation with AKAZE, a Sonar SLAM for Autonomous Marine Vehicles
 
-- 感知 · arxiv_ro · 16.3 天前
+- 感知 · arxiv_ro · 16.5 天前
 - [arXiv](https://arxiv.org/abs/2611.27817) · [PDF](https://arxiv.org/pdf/2611.27817v1)
 - Forward-looking sonar (FLS) provides reliable underwater perception where optical sensing is limited, but its use for navigation is hindered by the unobserved elevation of each return. As a result, motion estimated directly from sonar images suffers from an un…
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 73. `5.86` AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control
+### 77. `5.85` AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control
 
-- 感知 · arxiv_ro · 16.6 天前
+- 感知 · arxiv_ro · 16.8 天前
 - [arXiv](https://arxiv.org/abs/2611.27397) · [PDF](https://arxiv.org/pdf/2611.27397v1)
 - Parametric body models expose incompatible pose and shape controls, tying humanoid policies to particular input formats. AnyBodyCodec learns a shared representation through native conversion, then reuses it for new body models and control with its core frozen.…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 74. `5.85` Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models
+### 78. `5.85` Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models
 
-- 感知 · arxiv_ro · 16.6 天前
+- 感知 · arxiv_ro · 16.8 天前
 - [arXiv](https://arxiv.org/abs/2611.27344) · [PDF](https://arxiv.org/pdf/2611.27344v1)
 - Action-conditioned video world models imagine future observations under candidate robot actions, providing a promising visual tool for robot policy evaluation and interaction simulation. However, existing video world models often optimize global reconstruction…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 75. `5.72` GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM
+### 79. `5.72` GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM
 
-- 感知 · hf_papers · 13.0 天前
+- 感知 · hf_papers · 13.2 天前
 - [arXiv](https://arxiv.org/abs/2611.32335) · [PDF](https://arxiv.org/pdf/2611.32335) · [代码](https://github.com/InSAI-Lab/GOLD-SLAM) · [主页](https://insailab.org/gold-slam)
 - GOLD-SLAM integrates panoramic Gaussian splatting with LiDAR depth priors for omnidirectional SLAM, improving pose estimation and geometric reconstruction while maintaining competitive rendering quality.
 - 命中关键词：slam
 
 - [ ] 已读
 
-### 76. `5.57` RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware
+### 80. `5.57` RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware
 
-- 通用 · arxiv_ro · 10.6 天前
+- 通用 · arxiv_ro · 10.8 天前
 - [arXiv](https://arxiv.org/abs/2611.35798) · [PDF](https://arxiv.org/pdf/2611.35798v1)
 - Results in multi-robot research come from trials, in simulation and with physical robots. The conditions of each trial are often tracked by hand, so a trial that did not run as declared can still count as evidence and change the reported result without anyone …
 - 命中关键词：ros
 
 - [ ] 已读
 
-### 77. `5.55` Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild
+### 81. `5.55` Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild
 
-- 感知 · arxiv_cv · 12.2 天前
+- 感知 · arxiv_cv · 12.4 天前
 - [arXiv](https://arxiv.org/abs/2611.33145) · [PDF](https://arxiv.org/pdf/2611.33145v1)
 - Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, w…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 78. `5.55` ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification
+### 82. `5.55` ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification
 
-- 感知 · arxiv_cv · 12.2 天前
+- 感知 · arxiv_cv · 12.4 天前
 - [arXiv](https://arxiv.org/abs/2611.33143) · [PDF](https://arxiv.org/pdf/2611.33143v1)
 - Embodied spatial intelligence requires agents to gather information through exploration and interaction, then use it to reason and act. Existing benchmarks insufficiently distinguish correct outcomes from completion of these task requirements. We introduce ROA…
 - 命中关键词：embodied
 
 - [ ] 已读
 
-### 79. `5.51` Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform
+### 83. `5.51` Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform
 
-- 感知 · arxiv_ro · 16.2 天前
+- 感知 · arxiv_ro · 16.4 天前
 - [arXiv](https://arxiv.org/abs/2611.27953) · [PDF](https://arxiv.org/pdf/2611.27953v1)
 - Neuromorphic sensing and computing offer a promising alternative to conventional deep learning pipelines for mobile robots, where perception must run continuously under tight latency and energy constraints. However, most neuromorphic solutions are still evalua…
 - 命中关键词：ros
 
 - [ ] 已读
 
-### 80. `5.46` AfterMath: Predicting 3D World Motion from Human and Robot Actions
+### 84. `5.46` AfterMath: Predicting 3D World Motion from Human and Robot Actions
 
-- 控制 · arxiv_cv · 4.2 天前
+- 控制 · arxiv_cv · 4.4 天前
 - [arXiv](https://arxiv.org/abs/2612.04328) · [PDF](https://arxiv.org/pdf/2612.04328v1)
 - Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or r…
 - 命中关键词：manipulation
 
 - [ ] 已读
 
-### 81. `5.33` PhysForce: Physics-aware Force Control for Interactive Video World Model
+### 85. `5.33` PhysForce: Physics-aware Force Control for Interactive Video World Model
 
-- 控制 · arxiv_cv · 16.7 天前
+- 控制 · arxiv_cv · 16.9 天前
 - [arXiv](https://arxiv.org/abs/2611.27164) · [PDF](https://arxiv.org/pdf/2611.27164v1)
 - Interactive video world models aim to predict how visual environments evolve in response to user interventions, including physically consistent state changes induced by applied forces. Existing methods often represent forces as motion trajectories, which may i…
 - 命中关键词：world model
 
 - [ ] 已读
 
-### 82. `5.29` RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution
+### 86. `5.29` RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution
 
-- 控制 · hf_papers · 12.0 天前
+- 控制 · hf_papers · 12.2 天前
 - [arXiv](https://arxiv.org/abs/2611.34675) · [PDF](https://arxiv.org/pdf/2611.34675) · [主页](https://kaiknower.github.io/RoboEvo2/)
 - RoboEvo$^2$ recursively co-evolves a coding-agent harness and a vision-language-action policy, using policy failures to discover reusable skills and preference distillation to improve motor control, yielding large success gains without extra human demonstratio…
 - 命中关键词：policy
 
 - [ ] 已读
 
-### 83. `5.23` FrederikHasecke/paraflex-gripper
+### 87. `5.23` FrederikHasecke/paraflex-gripper
 
-- 控制 · github · 6.3 天前
+- 控制 · github · 6.5 天前
 - [原文](https://github.com/FrederikHasecke/paraflex-gripper)
 - Parallel-jaw gripper with compliant TPU Fin Ray fingers for the SO-101 robot arm. 3D-printed, driven by the stock STS3215 servo, works with LeRobot. A remix of the Norma Core pgripper and the XLeRobot soft fins.
 - 命中关键词：lerobot
@@ -1996,19 +2113,38 @@
 
 - [ ] 已读
 
-### 84. `5.21` Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control
+### 88. `5.21` Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control
 
-- 控制 · hf_papers · 14.0 天前
+- 控制 · hf_papers · 14.2 天前
 - [arXiv](https://arxiv.org/abs/2611.29897) · [PDF](https://arxiv.org/pdf/2611.29897) · [代码](https://github.com/AIGeeksGroup/MotionMamba2.0) · [主页](https://aigeeksgroup.github.io/MotionMamba2.0/)
 - Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion …
 
 - [ ] 已读
 
+### 89. `5.10` MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control
+
+- 控制 · arxiv_ro · 2.5 天前
+- [arXiv](https://arxiv.org/abs/2612.07741) · [PDF](https://arxiv.org/pdf/2612.07741v1)
+- Transferring human manipulation demonstrations across robot embodiments offers a scalable alternative to collecting robot-specific demonstrations, but differences in contact geometry and actuation make such transfer challenging. We present MorphMPC, a morpholo…
+- 命中关键词：manipulation, dexterous, policy
+
+- [ ] 已读
+
+### 90. `5.01` Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models
+
+- 感知 · arxiv_ro · 2.8 天前
+- [arXiv](https://arxiv.org/abs/2612.07033) · [PDF](https://arxiv.org/pdf/2612.07033v1)
+- Vision-language-action (VLA) models provide a foundation for lightweight online reinforcement learning in fine manipulation. However, reconstructing their hidden features does not guarantee that control-relevant information is preserved, and a lightweight cont…
+- 命中关键词：vla, manipulation, policy
+
+- [ ] 已读
+
 ---
 
-## 🗑 已过滤（<5.0，共 878 条）
+## 🗑 已过滤（<5.0，共 938 条）
 
 - `4.96` SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasonin
+- `4.96` AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Lan
 - `4.96` SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial 
 - `4.96` Action from a Reference Image
 - `4.95` Steering Policies with Emergent Registers
@@ -2016,21 +2152,20 @@
 - `4.95` ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative 
 - `4.94` Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residu
 - `4.94` HoloMotion-2 Technical Report
+- `4.93` Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Ta
 - `4.92` ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vi
 - `4.92` Reinforcement Learning for VLAs Requires Updating Only a Single Layer
 - `4.92` Exposure-Window Online Occupancy Calibration and Learned Backups for Safe Naviga
 - `4.92` LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening
+- `4.92` Launch Adapter Ring Detection and Pose Estimation for Robotic Grasping of In-Orb
 - `4.92` Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Trai
 - `4.91` Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric 
-- `4.91` Escapingthe instruction blackhole of vision-language-action policies via optimal
 - `4.91` HoloBrain-0.5 Technical Report
+- `4.91` Escapingthe instruction blackhole of vision-language-action policies via optimal
 - `4.90` ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidanc
 - `4.90` GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models
 - `4.90` DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstration
 - `4.90` OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vis
 - `4.88` Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface
-- `4.85` Can the General Public Teach Robots Using Vision-Language-Action Models? A Study
-- `4.81` Speculative Action Generation for World Action Models
-- `4.81` Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision
-- `4.81` SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice
-- …另有 853 条
+- `4.84` Can the General Public Teach Robots Using Vision-Language-Action Models? A Study
+- …另有 913 条
