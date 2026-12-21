@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:31:42+08:00",
+  "updated_at": "2026-12-22T07:31:47+08:00",
   "done": {
     "p-camera-model": "2026-11-05",
     "c-basics": "2026-11-07",
@@ -9,7 +9,8 @@
     "c-power": "2026-11-24",
     "p-pose-estimation": "2026-11-28",
     "c-mcu": "2026-12-12",
-    "p-lie-group": "2026-12-17"
+    "p-lie-group": "2026-12-17",
+    "p-slam-vio": "2026-12-22"
   },
   "started": {
     "p-camera-model": "2026-11-02",
@@ -21,6 +22,7 @@
     "p-pose-estimation": "2026-11-24",
     "c-mcu": "2026-11-28",
     "p-lie-group": "2026-12-12",
-    "p-slam-vio": "2026-12-17"
+    "p-slam-vio": "2026-12-17",
+    "c-feedback": "2026-12-22"
   }
 }
